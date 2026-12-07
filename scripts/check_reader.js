@@ -87,7 +87,7 @@ async function main() {
   await sleep(4000);
   for (const book of books) {
     await send("Page.navigate", { url: `http://127.0.0.1:${port}/?rdr=${Date.now()}#cards/${book}` });
-    for (let i = 0; i < 40; i++) {
+    for (let i = 0; i < 120; i++) {                                    // up to ~60 s on a busy machine
       await sleep(500);
       const ready = await send("Runtime.evaluate", { expression: "!!(window.BOOKS && window.BOOKS.length && document.querySelector('.card-wrap'))", returnByValue: true });
       if (ready.result && ready.result.result && ready.result.result.value) break;

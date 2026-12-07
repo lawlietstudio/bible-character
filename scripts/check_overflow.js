@@ -78,15 +78,17 @@ async function main() {
   await send("Page.navigate", { url: `http://127.0.0.1:${port}/?warm=1#cards/${books[0]}` });   // warm-up load: the first page of a session renders before the web fonts arrive
   await sleep(4000);
   for (const book of books) {
-    await send("Page.navigate", { url: `http://127.0.0.1:${port}/?ovf=${Date.now()}#cards/${book}` });
-    await sleep(2500);
-    let r;
-    for (let i = 0; i < 20; i++) {
-      r = await send("Runtime.evaluate", { expression: PAGE_JS, returnByValue: true });
-      if (r.result && r.result.result && r.result.result.value && r.result.result.value.cards) break;
-      await sleep(500);
+    let r, v;
+    for (let attempt = 0; attempt < 3 && !(v && v.cards); attempt++) {     // the first page of a browser session can be slow to render
+      await send("Page.navigate", { url: `http://127.0.0.1:${port}/?ovf=${Date.now()}#cards/${book}` });
+      await sleep(3000);
+      for (let i = 0; i < 90; i++) {                                     // up to ~45 s: a busy machine can be slow to load ~50 data files
+        r = await send("Runtime.evaluate", { expression: PAGE_JS, returnByValue: true });
+        v = r.result && r.result.result && r.result.result.value;
+        if (v && v.cards) break;
+        await sleep(500);
+      }
     }
-    const v = r.result && r.result.result && r.result.result.value;
     if (!v || !v.cards) { console.log(`✗ ${book}: no cards rendered (is the server on :${port} and the book wired in index.html?)`); bad++; continue; }
     if (!v.problems.length) console.log(`✓ ${book}: ${v.cards} cards, no clipping at ${widths.join("/")}px in ${modes.join("/")}`);
     else {
