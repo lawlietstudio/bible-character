@@ -29,12 +29,14 @@ const warn = (id, msg) => { warnings++; console.log(`  ! [${id}] ${msg}`); };
 // editorial footnotes inside 和合本 verses, e.g. （原文是大君）（或譯：皇后） — keep in sync with js/app.js
 const stripNotes = (s) => s.replace(/（[^）]*(?:：|節同|下同|同義|或譯|原文|別名|看第|又名|又作|見上節|章.{0,6}節名|見.{1,4}章)[^）]*）/g, "");
 const normEn = (s) => s.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ");
+const nameRe = (x) => new RegExp("(?<![A-Za-z])" + x + "(?![A-Za-z])", "i");   // plain English names — no regex escaping needed
 const normZh = (s) => stripNotes(s).replace(/\s+/g, "");
 
 // 當代譯本 (data/<book>.ccb.js, Biblica Open Chinese Contemporary Bible, CC BY-SA 4.0) is an optional layer. When a file exists it must
 // line up verse-for-verse with the 和合本 text, be plain text, and keep the licence notice at its top (CC BY-SA requires it).
 let ccbBooks = 0, ccbVerses = 0;
 window.BOOKS.filter((b) => !only || b.id === only).forEach((b) => {
+  if (b.enOnly) return;                                  // English-only scriptures (Book of Mormon) have no Chinese text at all
   const file = path.join(dataDir, `${b.id}.ccb.js`);
   if (!fs.existsSync(file)) { warn(b.id, `no data/${b.id}.ccb.js — the 當代譯本 line will not show for this book (scripts/fetch_ccb.py ${b.id})`); return; }
   const head = fs.readFileSync(file, "utf8").split("\n").slice(0, 10).join("\n");
@@ -97,12 +99,21 @@ CARDS.forEach((c) => {
   if (!vs) err(id, `quote ref not found: ${c.quote.ref}`);
   else {
     const zh = normZh(vs.map((v) => v.zh).join("")), en = normEn(vs.map((v) => v.en).join(" "));
-    if (!zh.includes(normZh(c.quote.zh))) err(id, `quote.zh not an exact excerpt of ${c.quote.ref}: 「${c.quote.zh}」`);
+    const enOnlyBook = (window.BOOKS.find((b) => b.id === c.book) || {}).enOnly;   // no Chinese verse text: quote.zh is this site's own rendering
+    if (!enOnlyBook && !zh.includes(normZh(c.quote.zh))) err(id, `quote.zh not an exact excerpt of ${c.quote.ref}: 「${c.quote.zh}」`);
     if (!en.includes(normEn(c.quote.en))) err(id, `quote.en not an exact excerpt of ${c.quote.ref}: "${c.quote.en}"`);
   }
   // verse counts shown on the card
   let n = 0;
-  if (c.names) {
+  const enOnlyCard = (window.BOOKS.find((b) => b.id === c.book) || {}).enOnly;
+  if (enOnlyCard && c.enNames) {                          // English-only book: count the English names instead
+    const seen = new Set();
+    const res = c.enNames.map(nameRe);
+    for (const [chNo, chap] of Object.entries(TEXT[c.book]))
+      for (const v of Object.values(chap)) if (res.some((re) => re.test(v.en))) { n++; seen.add(+chNo); }
+    const missing = [...seen].filter((x) => !c.ch.includes(x));
+    if (missing.length) warn(id, `name appears in chapters ${missing.join(",")} but card.ch is ${c.ch.join(",")}`);
+  } else if (c.names && !enOnlyCard) {
     const seen = new Set();
     for (const [chNo, chap] of Object.entries(TEXT[c.book]))
       for (const v of Object.values(chap)) if (c.names.some((nm) => v.zh.includes(nm))) { n++; seen.add(+chNo); }

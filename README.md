@@ -35,6 +35,17 @@
 
 做書的次序：從耶利米書起，跟著正典次序往下做（耶利米書 ✔ → 耶利米哀歌 ✔ → 以西結書 ✔ → 何西阿書 ✔ → 約珥書 ✔ → 阿摩司書 ✔ → 俄巴底亞書 ✔ → 約拿書 ✔ → 彌迦書 ✔ → 那鴻書 ✔ → 哈巴谷書 ✔ → 西番雅書 ✔ → 哈該書 ✔ → 撒迦利亞書 ✔ → 瑪拉基書 ✔ → 馬太福音 ✔ → 馬可福音 ✔ → 路加福音 ✔ → 約翰福音 ✔ → 使徒行傳 ✔ → 羅馬書 ✔ → 哥林多前書 ✔ → 哥林多後書 ✔ → 加拉太書 ✔ → 以弗所書 ✔ → 腓立比書 ✔ → 歌羅西書 → …；但以理書、路得記已完成會跳過）。
 
+### 摩爾門經 The Book of Mormon（只有英文經文，不屬於聖經正典）
+
+《摩爾門經》是末世聖徒教會（俗稱摩爾門教會）及其他末世聖徒教派的經典，不屬於基督教聖經正典。本站把它當作獨立的一組人物卡，只作人物與故事的介紹，不代表任何教派立場。英文經文取自 Project Gutenberg 電子書 #17（美國公有領域）；官方中文譯本的版權屬 Intellectual Reserve, Inc.，所以本站**不轉載**，只在每章附上教會官方中文頁面的連結；卡片上的中文是本站自撰，並非官方翻譯。
+
+| 部 | 書卷 | 卡數 | 章／節 |
+|---|---|---|---|
+| 摩爾門經第 1 卷 | 尼腓一書 1 Nephi | 16 | 22 章／618 節 |
+| 摩爾門經第 2 卷 | 尼腓二書 2 Nephi | 16 | 33 章／779 節 |
+
+做書的次序：按書的次序往下做（尼腓一書 ✔ → 尼腓二書 ✔ → 雅各書 → 以挪士書 → 雅龍書 → 奧姆乃書 → 摩爾門語 → 摩賽亞書 → 阿爾瑪書 → 希拉曼書 → 尼腓三書 → 尼腓四書 → 摩爾門書 → 以帖書 → 摩羅乃書）。
+
 **線上版：<https://lawlietstudio.github.io/bible-character/>**（GitHub Pages，每次 push 到 `main` 自動更新）
 
 ## 開啟
@@ -132,7 +143,8 @@ python scripts/optimize_art.py                        # 輸出到 assets/art-var
 3. `scripts/art_prompts.json` 的 `books` 加該書的 `setting`（年代、地方的畫風）和每張卡的 `scenes`，生成插畫
 4. `index.html` 加一個 `<script src="data/<書>.cards.js">`（經文檔不用加，會按需載入）
 5. 需要新的卡片屬性顏色時：`data/common.js` 的 `TYPES` 加一項，`css/style.css` 加對應的 `[data-type="…"]` 顏色
-6. `node scripts/validate.js`，再用瀏覽器看一遍（尤其是卡面文字有沒有擠出來）
+6. `node scripts/validate.js`，再看一遍卡面文字有沒有擠出來：開著本機網站（`python -m http.server 5173 --bind 127.0.0.1`）後，跑 `node scripts/check_overflow.js <書>`（用 headless Edge/Chrome 逐張卡、各寬度、各語言檢查有沒有被截）與 `node scripts/check_reader.js <書>`（逐章數節數、開每張卡的詳情、抓 JavaScript 錯誤）；也可以用瀏覽器自己看
+   - 只有英文經文的經典（目前是摩爾門經）：`python scripts/fetch_bom.py` 解析公有領域英文版寫出 `data/bom-<書>.text.js`；該書的 `BOOKS.push` 加 `enOnly: true`、`official`（教會官方網站的書名代號，用來連結中文頁）、`series`、`titleEn`、`note`；人物卡用 `enNames`（英文名）計算出場節數；`quote.zh` 是本站自撰，`validate.js` 不檢查，其餘照舊
 7. `git add -A && git commit && git push`：GitHub Actions 會自動驗證並部署（見下）
 
 ## 部署（CI/CD）

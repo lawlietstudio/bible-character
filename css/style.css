@@ -580,3 +580,9 @@ body[data-lang="both"] .pl-title .en { display: none; }
 .book-pick optgroup { background: #0d1022; color: var(--gold); font-style: normal; }
 body[data-lang="both"] .chmap-cap :is(b, a) .zh + .en { margin-left: .5em; opacity: .75; font-weight: 500; }
 body[data-lang="both"] .chmap-cap > .zh + .en { margin-left: .5em; opacity: .75; }
+
+/* English-only scripture (Book of Mormon): no Chinese verse text exists on this site, so show the English line in every language mode */
+body[data-textonly="en"] .vzs { display: none !important; }
+body[data-textonly="en"][data-lang] :is(.v .ve, .vpair > p.en) { display: block !important; }
+.book-note { margin: 12px 0 0; padding: 10px 14px; border-left: 3px solid var(--gold); background: rgba(255, 255, 255, .05); border-radius: 8px; font-size: 14px; line-height: 1.6; color: var(--ink-dim); }
+.book-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }

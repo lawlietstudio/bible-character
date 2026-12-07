@@ -112,11 +112,15 @@
     }
     return out.join(", ");
   }
+  const nameRe = (x) => new RegExp("(?<![A-Za-z])" + x + "(?![A-Za-z])", "i");   // plain English names — no regex escaping needed
   const mentionCache = {};
   function mentions(c) {
     if (c.id in mentionCache) return mentionCache[c.id];
     let n = 0;
-    if (c.names) { for (const ch of Object.values(TEXT)) for (const v of Object.values(ch)) if (c.names.some((x) => v.zh.includes(x))) n++; }
+    if (BOOK.enOnly && c.enNames) {                       // English-only book: count English name matches
+      const res = c.enNames.map(nameRe);
+      for (const ch of Object.values(TEXT)) for (const v of Object.values(ch)) if (res.some((re) => re.test(v.en))) n++;
+    } else if (c.names && !BOOK.enOnly) { for (const ch of Object.values(TEXT)) for (const v of Object.values(ch)) if (c.names.some((x) => v.zh.includes(x))) n++; }
     else for (const r of c.passages) n += getVerses(r).length;
     return (mentionCache[c.id] = n);
   }
@@ -174,13 +178,16 @@
   /* ── cards view ────────────────────────────────────────────────────────── */
   function cardsViewHTML() {
     const fan = BOOK.fan.map((id) => cardHTML(byId[id], { eager: true })).join("");
-    const setNo = BOOK.order;                    // position in the canon (Ruth = 8, Jeremiah = 24 …)
+    const setNo = BOOK.series ? BOOK.order - 66 : BOOK.order;   // position in the canon (Ruth = 8, Jeremiah = 24 …); Book of Mormon books count from 1
     return `
 <section class="hero">
   <div>
-    <p class="eyebrow"><span class="zh">聖經第 ${setNo} 卷 · 人物卡</span><span class="en">Bible book ${setNo} · Character Cards</span></p>
-    <h1><span class="zh">${esc(BOOK.zh)}</span><span class="en">The Book of ${esc(BOOK.en)}</span></h1>
+    <p class="eyebrow">${BOOK.series
+      ? `<span class="zh">${esc(BOOK.series.zh)}第 ${setNo} 卷 · 人物卡</span><span class="en">${esc(BOOK.series.en)}, book ${setNo} · Character Cards</span>`
+      : `<span class="zh">聖經第 ${setNo} 卷 · 人物卡</span><span class="en">Bible book ${setNo} · Character Cards</span>`}</p>
+    <h1><span class="zh">${esc(BOOK.zh)}</span><span class="en">${esc(BOOK.titleEn || "The Book of " + BOOK.en)}</span></h1>
     <p class="lead stack"><span class="zh">${esc(BOOK.summary.zh)}</span><span class="en">${esc(BOOK.summary.en)}</span></p>
+    ${BOOK.note ? `<p class="book-note stack"><span class="zh">${esc(BOOK.note.zh)}</span><span class="en">${esc(BOOK.note.en)}</span></p>` : ""}
     <div class="hero-meta">
       <span class="pill">${BOOK.chapters} <span class="zh">章</span><span class="en">chapters</span></span>
       <span class="pill">${TOTAL_VERSES} <span class="zh">節</span><span class="en">verses</span></span>
@@ -323,6 +330,7 @@ ${COMPACT() ? `
     <button class="btn primary" type="button" data-play="chapter">🔊 <span class="zh">朗讀本章</span><span class="en">Listen to this chapter</span></button>
     <button class="btn" type="button" data-act="settings">Aa <span class="zh">文字大小與朗讀設定</span><span class="en">Text size &amp; voice</span></button>
   </div>
+  ${BOOK.enOnly ? `<p class="book-note stack"><span class="zh">此書經文只提供英文（美國公有領域版本），因為官方中文譯本受版權保護。中文請閱讀 <a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/${BOOK.official}/${n}?lang=zho" target="_blank" rel="noopener">教會官方網站本章的中文本 ↗</a>。</span><span class="en">English only (US public-domain text) — the official Chinese translation is copyrighted. Read this chapter in Chinese on <a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/${BOOK.official}/${n}?lang=zho" target="_blank" rel="noopener">the Church’s official site ↗</a>.</span></p>` : ""}
   <div class="verses">${verses}</div>
   <div class="chnav">
     ${n > 1 ? `<a class="btn" href="#read/${BOOK.id}/${n - 1}">← <span class="zh">第 ${n - 1} 章</span><span class="en">Chapter ${n - 1}</span></a>` : "<span></span>"}
@@ -464,7 +472,8 @@ ${COMPACT() ? `
   function renderView(view) {
     state.view = view; state.renderedBook = BOOK.id;
     document.body.dataset.view = view;
-    document.title = `${BOOK.zh} ${BOOK.en} · 聖經人物卡 Bible Character Cards`;
+    document.body.dataset.textonly = BOOK.enOnly ? "en" : "";            // English-only scripture (Book of Mormon): hide the empty Chinese verse column
+    document.title = BOOK.series ? `${BOOK.zh} ${BOOK.en} · ${BOOK.series.zh}人物卡 ${BOOK.series.en} Character Cards` : `${BOOK.zh} ${BOOK.en} · 聖經人物卡 Bible Character Cards`;
     $("#nav-cards").setAttribute("aria-current", view === "cards" ? "page" : "false");
     $("#nav-read").setAttribute("aria-current", view === "read" ? "page" : "false");
     $("#nav-cards").setAttribute("href", "#cards/" + BOOK.id);
@@ -597,6 +606,7 @@ ${COMPACT() ? `
   function parts(zh, en) {
     const mode = state.ttsLang === "auto" ? state.lang : state.ttsLang;
     const z = { lang: "zh", text: zh }, e = { lang: "en", text: en };
+    if (BOOK.enOnly && !zh) return [e];                   // no Chinese verse text for this scripture
     return mode === "zh" ? [z] : mode === "en" ? [e] : [z, e];
   }
   function refSpeech(ref) {
