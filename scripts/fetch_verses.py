@@ -20,6 +20,28 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = {
     # id: (FHL short Chinese name, bible-api slug, chapters)
+    "genesis": ("創", "genesis", 50),
+    "exodus": ("出", "exodus", 40),
+    "leviticus": ("利", "leviticus", 27),
+    "numbers": ("民", "numbers", 36),
+    "deuteronomy": ("申", "deuteronomy", 34),
+    "joshua": ("書", "joshua", 24),
+    "judges": ("士", "judges", 21),
+    "1samuel": ("撒上", "1+samuel", 31),
+    "2samuel": ("撒下", "2+samuel", 24),
+    "1kings": ("王上", "1+kings", 22),
+    "2kings": ("王下", "2+kings", 25),
+    "1chronicles": ("代上", "1+chronicles", 29),
+    "2chronicles": ("代下", "2+chronicles", 36),
+    "ezra": ("拉", "ezra", 10),
+    "nehemiah": ("尼", "nehemiah", 13),
+    "esther": ("斯", "esther", 10),
+    "job": ("伯", "job", 42),
+    "psalms": ("詩", "psalms", 150),
+    "proverbs": ("箴", "proverbs", 31),
+    "ecclesiastes": ("傳", "ecclesiastes", 12),
+    "songofsongs": ("歌", "song+of+solomon", 8),
+    "isaiah": ("賽", "isaiah", 66),
     "daniel": ("但", "daniel", 12),
     "ruth": ("得", "ruth", 4),
     "jeremiah": ("耶", "jeremiah", 52),
@@ -59,9 +81,9 @@ BOOKS = {
     "james": ("雅", "james", 5),
     "1peter": ("彼前", "1+peter", 5),
     "2peter": ("彼後", "2+peter", 3),
-    "1john": ("約壹", "1+john", 5),
-    "2john": ("約貳", "2+john", 1),
-    "3john": ("約參", "3+john", 1),
+    "1john": ("約一", "1+john", 5),
+    "2john": ("約二", "2+john", 1),
+    "3john": ("約三", "3+john", 1),
     "jude": ("猶", "jude", 1),
     "revelation": ("啟", "revelation", 22),
 }
@@ -103,12 +125,21 @@ def fetch_book(book: str) -> dict:
         )
         # bible-api.com reads "obadiah 1" as *verse* 1 for one-chapter books, so ask for the verse range explicitly
         ref = f"{slug}+{ch}:1-{len(zh['record'])}" if chapters == 1 else f"{slug}+{ch}"
-        en = get_json(f"https://bible-api.com/{ref}?translation=web")
+        try:
+            en = get_json(f"https://bible-api.com/{ref}?translation=web")
+        except RuntimeError:
+            # WEB numbers some books one verse shorter than 和合本 (e.g. 3 John has 14 verses, 和合本 15): retry without the last verse
+            if chapters != 1:
+                raise
+            en = get_json(f"https://bible-api.com/{slug}+{ch}:1-{len(zh['record']) - 1}?translation=web")
         verses: dict[str, dict] = {}
         for rec in zh["record"]:
             verses[str(rec["sec"])] = {"zh": clean_zh(rec["bible_text"]), "en": ""}
         for v in en["verses"]:
             verses.setdefault(str(v["verse"]), {"zh": "", "en": ""})["en"] = clean_en(v["text"])
+        for k, v in verses.items():
+            if v["zh"] and not v["en"] and chapters == 1 and int(k) == len(zh["record"]):
+                v["en"] = "(included in the previous verse in the WEB numbering)"
         missing = [k for k, v in verses.items() if not v["zh"] or not v["en"]]
         if missing:
             print(f"  WARNING chapter {ch}: incomplete verses {missing}", file=sys.stderr)
