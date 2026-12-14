@@ -55,6 +55,9 @@ const PAGE_JS = `((widths, modes, TOL) => {
   return { cards: wraps.length, problems: out };
 })(${JSON.stringify(widths)}, ${JSON.stringify(modes)}, ${tol})`;
 
+const killTree = (proc) => {            // headless Edge/Chrome spawns many child processes; kill the whole tree
+  try { if (process.platform === "win32") spawn("taskkill", ["/pid", String(proc.pid), "/T", "/F"], { stdio: "ignore" }); else killTree(proc); } catch { /* ignore */ }
+};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function main() {
@@ -67,7 +70,7 @@ async function main() {
     await sleep(500);
     try { target = (await (await fetch(`http://127.0.0.1:${dbg}/json`)).json()).find((t) => t.type === "page"); } catch { /* not up yet */ }
   }
-  if (!target) { proc.kill(); throw new Error("could not reach the browser's debugging port"); }
+  if (!target) { killTree(proc); throw new Error("could not reach the browser's debugging port"); }
   const ws = new WebSocket(target.webSocketDebuggerUrl);
   await new Promise((r, j) => { ws.onopen = r; ws.onerror = j; });
   let id = 0; const pending = new Map();
@@ -97,7 +100,7 @@ async function main() {
       for (const p of v.problems.slice(0, 40)) console.log(`   ${p.id}  ${p.mode} @${p.w}px  ${p.bad.join(", ")}`);
     }
   }
-  ws.close(); proc.kill();
+  ws.close(); killTree(proc);
   try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* ignore */ }
   process.exit(bad ? 1 : 0);
 }

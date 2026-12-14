@@ -24,6 +24,9 @@ const browser = [
 ].find((p) => p && fs.existsSync(p));
 if (!browser) { console.error("no Edge/Chrome found (set BROWSER_EXE)"); process.exit(2); }
 
+const killTree = (proc) => {            // headless Edge/Chrome spawns many child processes; kill the whole tree
+  try { if (process.platform === "win32") spawn("taskkill", ["/pid", String(proc.pid), "/T", "/F"], { stdio: "ignore" }); else killTree(proc); } catch { /* ignore */ }
+};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const READER_JS = (book) => `(async () => {
@@ -71,7 +74,7 @@ async function main() {
     await sleep(500);
     try { target = (await (await fetch(`http://127.0.0.1:${dbg}/json`)).json()).find((t) => t.type === "page"); } catch { /* not up yet */ }
   }
-  if (!target) { proc.kill(); throw new Error("could not reach the browser's debugging port"); }
+  if (!target) { killTree(proc); throw new Error("could not reach the browser's debugging port"); }
   const ws = new WebSocket(target.webSocketDebuggerUrl);
   await new Promise((r, j) => { ws.onopen = r; ws.onerror = j; });
   let id = 0; const pending = new Map(); const errors = [];
@@ -103,7 +106,7 @@ async function main() {
     if (problems.length) bad++;
   }
   if (errors.length) { console.log(`✗ ${errors.length} JavaScript error(s):`); [...new Set(errors)].slice(0, 8).forEach((e) => console.log("   " + String(e).split("\n")[0])); bad++; }
-  ws.close(); proc.kill();
+  ws.close(); killTree(proc);
   try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* ignore */ }
   process.exit(bad ? 1 : 0);
 }
