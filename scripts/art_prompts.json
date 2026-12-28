@@ -1090,6 +1090,201 @@
         "pahoran_forgives_moroni": "Pahoran, a calm chief judge in simple robes, reading a harsh letter from Moroni in a makeshift outpost, then writing a gentle reply with a gracious face, a small lamp lighting the page, the capital's distant smoke suggesting his own trouble; forgiveness and patience; warm and quiet.",
         "alma_departs_and_blesses_helaman": "The elderly Alma on a hilltop at dawn laying a blessing hand on his son Helaman and others, then walking alone toward the horizon where a golden light opens, the people watching from below, the land blessed with grain; a departure like Moses; peaceful and radiant."
       }
+    },
+    "exodus": {
+      "setting": "Setting: the book of Exodus in ancient Egypt and the Sinai wilderness: mud-brick slave quarters, the Nile with papyrus reeds, painted palace columns, rocky red desert mountains, tents of a great camp. Egyptians in white linen with broad collars; Israelites in simple wool tunics, striped cloaks and headcloths. Moses, when grown and called, is an old man with a long silver beard, a rust-red striped mantle and a plain wooden shepherd's staff; Aaron has a shorter dark-grey beard. God is never shown as a person, only as fire, cloud or light. Palette: desert ochre, brick red, reed green, turquoise river, night indigo; epic and reverent, never gory.",
+      "scenes": {
+        "shiphrah_and_puah": "Two courageous Hebrew midwives, one older and one younger, standing side by side at the door of a mud-brick house with a lamp, one cradling a swaddled newborn, both looking calmly and defiantly toward the distant palace; quiet bravery.",
+        "jochebed": "A Hebrew mother kneeling among tall papyrus reeds at dawn, gently setting a pitch-sealed papyrus basket holding her sleeping baby onto the river, her face full of love and fear; tender.",
+        "miriam": "The prophetess Miriam, a lively woman with a headcloth, raising a hand drum and leading a joyful line of dancing women on the shore of the sea, waves and bright morning behind them; exultant song.",
+        "pharaohs_daughter": "An Egyptian princess in white linen and a jeweled collar at the river's edge, lifting the lid of a papyrus basket and looking with compassion at a crying baby, her attendants behind her among the reeds.",
+        "moses": "Moses on a rocky height, staff in hand, rust-red mantle blown by the wind, his face shining with reflected light as a great cloud glows before him; dignified, humble, awe.",
+        "burning_bush_i_am": "A desert thorn bush blazing with golden fire yet not consumed on a mountain slope, a shepherd with bare feet kneeling and shielding his face, his sandals beside him and a few sheep behind; holy stillness.",
+        "zipporah": "Zipporah, a young Midianite woman with braided dark hair and colorful woven robe, at a desert well with a water jar and her father's sheep, looking thoughtfully toward a traveler's staff leaning on the stones; warm evening.",
+        "aaron": "Aaron the first high priest in the vestments of blue, purple and scarlet with a breastpiece of twelve gemstones and a turban, holding a censer with rising incense before the tent entrance; solemn and compassionate.",
+        "pharaoh_of_the_exodus": "A proud pharaoh in a striped royal headdress seated on a golden throne in a shadowed painted hall, arms crossed, turning his face away from the two plain-clothed old men who stand before him; stubborn and ominous.",
+        "ten_plagues": "A wide view of an Egyptian city under judgment: a dark locust cloud and hail-laden storm sky over the palace, the river tinged red, a few frogs on the palace steps, while in the distance the Hebrew quarter stays in warm light; ominous, no people harmed shown.",
+        "passover": "A Hebrew family at night inside a mud-brick home, standing ready with staffs and sandals on, eating roast lamb and flat bread around a low table, the doorframe visibly marked with red, lamplight warm; watchful and hopeful.",
+        "crossing_the_red_sea": "The sea divided into two towering walls of turquoise water, a great procession of families with their animals walking on the dry seabed toward the far shore, Moses with raised staff in the foreground, strong wind and dawn light; majestic.",
+        "pillar_of_cloud_and_fire": "A vast night camp in the desert with a towering pillar of fire glowing gold above the tents, turning into a white pillar of cloud on the horizon where dawn begins, a child pointing up at it; guidance and protection.",
+        "manna_from_heaven": "At dawn in the wilderness, people stooping with baskets and jars to gather small white frost-like flakes from the dew-covered ground, a little girl tasting one with a surprised smile; provision.",
+        "water_from_the_rock": "Moses striking a great rock with his staff and a strong stream of clear water bursting out, thirsty families and their flocks rushing forward with jars and cupped hands in a dry red canyon; relief.",
+        "amalek_and_raised_hands": "On a hilltop, an old man Moses seated on a stone with both arms raised holding his staff, two companions on either side holding up his weary arms, the sun setting, a distant battle suggested only by dust and banners in the valley.",
+        "jethro": "Jethro, a wise Midianite priest with a white beard and woven turban, sitting with Moses at the door of a tent over bread, gesturing in counsel while a long line of people wait in the distance; fatherly advice.",
+        "mount_sinai": "A great dark mountain wrapped in thick cloud, lightning and fire at its summit, smoke rising like a furnace, the camp of Israel standing far below at the foot behind a boundary, a trumpet blast suggested by rings of light; overwhelming awe.",
+        "ten_commandments": "Moses holding two stone tablets close to his chest on a mountain path, the tablets facing slightly away so no writing is visible, golden light and cloud behind him; solemn gift.",
+        "golden_calf": "A golden calf statue on a stone altar surrounded by dancing revelers with drums, while in the foreground Moses on the mountain slope lifts two stone tablets about to throw them down, firelight against a dusk sky; dramatic.",
+        "moses_sees_gods_glory": "Moses sheltered in a cleft of a rock as an immense radiant glory of light passes by outside, his hands covering the opening, colors of dawn streaming across the mountain; no figure of God, only light; wonder.",
+        "bezalel_and_oholiab": "Two master craftsmen in a workshop tent, one hammering a golden lampstand and the other weaving blue, purple and scarlet cloth on a loom, acacia wood and tools around them, a soft inspiring glow; skill and joy.",
+        "the_tabernacle": "The tabernacle tent of linen curtains in a fenced courtyard with a bronze altar and basin, surrounded by the tents of the tribes, a radiant cloud settling upon it and filling it with light; God dwelling among the people."
+      }
+    },
+    "leviticus": {
+      "setting": "Setting: the book of Leviticus at the foot of Mount Sinai: the tabernacle courtyard with white linen curtains, bronze altar and laver, the camp of Israel in the wilderness, priests in white linen garments with sashes and turbans, the high priest in blue, purple and gold vestments, plain Israelite families in wool tunics. God is never shown as a person, only as cloud, fire or light. Palette: linen white, bronze, scarlet, olive, desert gold; reverent and orderly; no blood, no slaughter shown, never gory.",
+      "scenes": {
+        "burnt_offering": "A plainly dressed worshipper laying a hand gently on the head of a young bull beside a bronze altar while a priest in white linen waits, a tall column of smoke rising into a golden evening sky; wholehearted devotion, no slaughter.",
+        "grain_and_peace_offerings": "A family presenting a bowl of fine flour, a jar of olive oil, frankincense and flat cakes to a priest at the courtyard gate, then sharing a joyful meal under a tent awning; gratitude and fellowship.",
+        "sin_and_guilt_offerings": "A humble man kneeling in the courtyard with head bowed, holding two white doves in his hands toward a priest who reaches out kindly, the bronze altar glowing behind; confession and forgiveness.",
+        "ordination_of_the_priests": "Aaron and his four sons in new white priestly garments standing in a row before the tabernacle as Moses anoints Aaron's head with oil from a horn, fire blazing on the altar, people bowing in the distance.",
+        "nadab_and_abihu": "Two young priests holding bronze censers with strange smoke, standing hesitantly at the tabernacle entrance as a sudden blaze of white light bursts from within, their father turning away in silent grief; grave warning, no injury shown.",
+        "clean_and_unclean": "A priest examining a man's arm in gentle daylight outside the camp beside a basin of water, a fishing net with fish, birds and animals suggested around the edges as categories; care and order, respectful.",
+        "day_of_atonement": "The high priest alone in plain white linen stepping through a great embroidered veil into the Most Holy Place, a cloud of incense around the golden ark cover with two cherubim glowing softly; utmost solemnity.",
+        "the_scapegoat": "A single goat with a scarlet cord on its horns walking away into a vast empty desert at sunset, led by a man, while the camp and tabernacle lie far behind; sins carried away.",
+        "life_is_in_the_blood": "A priest pouring water over his hands beside the bronze altar with a small bowl covered by a cloth, a hunter in the distance covering the ground with earth, dawn light through a red-tinted sky; reverence for life, no blood visible.",
+        "be_holy": "An Israelite family at evening doing right: a merchant balancing honest scales, a young man standing to honor an old woman, a lamp lit at the tent door, the tabernacle cloud glowing in the distance.",
+        "love_your_neighbor": "A barley field at harvest with the corners left uncut, a poor widow and a foreign traveler gleaning while the owner smiles and offers them water; generosity and welcome.",
+        "the_feasts_of_yahweh": "A joyful festival: families sitting under leafy booths made of palm and willow branches, sheaves of grain, baskets of fruit, a ram's horn being blown, the tabernacle beyond under a starry evening; celebration.",
+        "eye_for_eye_and_the_blasphemer": "Elders seated in judgment at the tent entrance with a balanced pair of scales on a stone before them, two men standing to be heard, a calm serious mood; equal justice, no violence.",
+        "sabbath_year_and_jubilee": "A ram's horn sounding from a hill as a freed man embraces his family and walks back to his ancestral house among resting fields full of wild flowers; liberty and homecoming.",
+        "blessings_and_curses": "A split landscape along one road: on one side green rain-watered fields, vines and children playing; on the other a parched cracked land under a bronze sky; a shepherd at the fork; choice and consequence."
+      }
+    },
+    "numbers": {
+      "setting": "Setting: the book of Numbers, forty years in the wilderness from Sinai to the plains of Moab: great ordered camp of tribal tents with banners of plain color around the tabernacle, rocky deserts, dry wadis, the green hills of Canaan beyond, Moabite heights. Moses is an old man with a long silver beard, a rust-red striped mantle and a wooden staff; Aaron has a dark-grey beard and priestly vestments. God is never shown as a person, only as cloud, fire or light. Palette: sand, terracotta, sage green, cloud white, sunset rose; epic and human; never gory.",
+      "scenes": {
+        "census_and_camp": "A high view of the whole camp arranged in a square around the tabernacle, rows of tribal tents with plain colored banners on four sides, a pillar of cloud at the centre; order and purpose.",
+        "aaronic_blessing": "Aaron the high priest with both hands raised in blessing over a crowd of families with bowed heads, warm light falling on their faces like a shining countenance; peace.",
+        "quail_and_the_seventy_elders": "A flock of quail flying low over the camp in a windy sky while, in the foreground, seventy elders stand around the tent as a gentle light rests on their heads; provision and shared burden.",
+        "humble_moses": "Miriam and Aaron standing at the tent door speaking with crossed arms while Moses quietly bows his head in humility, a pillar of cloud descending beside them; tension and grace.",
+        "twelve_spies": "Two men carrying on a pole between their shoulders one enormous cluster of grapes, with pomegranates and figs, returning from green hill country, while other scouts gesture fearfully toward distant tall-walled cities.",
+        "caleb": "Caleb, a vigorous man with a short dark beard and ochre cloak, standing on a rock before an anxious crowd, one arm pointing confidently toward the green land beyond; courage and faith.",
+        "korah": "Korah, a richly dressed Levite holding a censer, leading a group of angry leaders who confront Moses and Aaron, while a great crack begins to open in the dry ground at their feet under a dark sky; rebellion, no one shown falling.",
+        "aarons_rod": "A wooden staff that has sprouted green leaves, white almond blossoms and ripe almonds, held up before the ark in soft tabernacle light while elders look on in wonder.",
+        "moses_strikes_the_rock": "An angry weary Moses striking a great rock twice with his staff, water gushing out, people and animals drinking, his brother beside him, a heavy cloud above suggesting sorrow; a costly moment.",
+        "bronze_serpent": "A bronze serpent lifted high on a pole in the camp, a sick man raising his eyes to it from his mat as light returns to his face, small snakes on the sand in the shadows; healing and hope.",
+        "balaam": "Balaam, a foreign seer with a tall cloth headdress and patterned robe, standing on a windswept height over the camp of Israel with arms opening in blessing, a single bright star rising; a king fuming behind him.",
+        "balaams_donkey": "A donkey stopping and crouching on a narrow vineyard path between stone walls, turning its head to speak to its startled rider with raised stick, while a shining angel with a drawn sword of light stands in the way ahead.",
+        "phinehas": "Phinehas, a young priest with a determined face, standing guard with a spear upright at the tabernacle entrance while the people weep, stormy sky clearing to light; zeal, no violence shown.",
+        "zelophehads_daughters": "Five sisters in modest colorful robes standing together before Moses, the high priest and elders at the tent entrance, the eldest speaking with calm confidence; justice for daughters."
+      }
+    },
+    "deuteronomy": {
+      "setting": "Setting: the book of Deuteronomy on the plains of Moab east of the Jordan at the end of the wilderness years: wide tribal camp, the Jordan valley, mountains of Moab and Mount Nebo, a view of the green land of Canaan. Moses is very old with a long silver-white beard, a rust-red striped mantle and a wooden staff; Joshua is a sturdy man with a short dark beard and ochre cloak. God is never shown as a person, only as cloud or light. Palette: sunset amber, olive, dusty rose, river blue; farewell warmth; never gory.",
+      "scenes": {
+        "hear_o_israel": "A father sitting at the doorway of his tent at sunrise teaching his little children, a hand on his heart, a small bound cord on his wrist, the mother listening, warm golden light; devotion at the heart of home.",
+        "chosen_not_because_you_are_great": "A small band of humble families with few flocks walking under an enormous starry sky, a single warm beam of light resting gently upon them while great distant cities and armies look mighty on the horizon.",
+        "the_ban_on_canaan": "Moses standing solemnly on a height pointing across the Jordan to fortified hill cities with idol pillars, his face grave, storm clouds gathering over the valley; a sober, difficult command; no battle shown.",
+        "man_does_not_live_by_bread_alone": "An old man telling a child beside a small fire in the wilderness, a basket of white manna between them and a ripe field of wheat and vines appearing in the distance; remember.",
+        "circumcise_your_heart": "An Israelite man kneeling with open hands and a softened face as warm light glows from his chest, behind him he shares bread and a cloak with a foreigner and an orphan child; inward change.",
+        "year_of_release": "A creditor tearing up a debt tally and pressing a full sack of grain into the arms of a poor man and his family at a courtyard gate, open hands, spring light; generosity.",
+        "justice_you_shall_pursue": "A gray-bearded judge seated at a city gate holding a balanced scale, refusing a bag of coins pushed toward him with a raised hand, a poor widow waiting with hope.",
+        "the_king_law": "A young king in a simple robe sitting by lamplight carefully copying words onto a scroll with a reed pen, his golden crown set aside on the table, a priest beside him; humility of rule.",
+        "prophet_like_moses": "A distant silhouette of a future prophet standing on a hill in a ray of dawn light, speaking to listening people, while Moses in the foreground looks toward him with hope.",
+        "ebal_and_gerizim": "Two mountains facing each other across a narrow valley, one green and lush, one bare and stony, tribes standing on both slopes with the ark and priests in the valley between; solemn ceremony.",
+        "choose_life": "Moses with outstretched arms before the gathered people at a fork in a road: one path bright with flowering fields and water, the other dim and barren; an earnest appeal.",
+        "joshua_commissioned": "Old Moses laying both hands on the head of kneeling Joshua before the tabernacle, a pillar of cloud glowing over them, the people watching; passing of leadership.",
+        "song_of_moses": "A great eagle stirring its nest and spreading wide wings to carry its young above a rocky crag, while below Moses sings with lifted face to the listening assembly.",
+        "moses_blesses_the_tribes": "Moses with raised hands blessing twelve groups of families arranged around him, everlasting arms suggested by two great curves of soft light beneath the whole scene; tenderness.",
+        "death_of_moses": "Old Moses alone on the summit of Mount Nebo at sunset, leaning on his staff and gazing across the Jordan to a vast green promised land bathed in gold; quiet, bittersweet, peaceful."
+      }
+    },
+    "joshua": {
+      "setting": "Setting: the book of Joshua in Canaan around the Jordan valley: the river in flood, the walled city of Jericho with palm trees, the hill country, tribal camps and the ark of the covenant carried on poles by white-robed priests. Joshua is a sturdy man with a short dark beard streaked with grey, a plain bronze breastplate and an ochre cloak. God is never shown as a person, only as light or cloud. Palette: palm green, sandstone, bronze, dawn blue; heroic and reverent; no graphic violence, never gory.",
+      "scenes": {
+        "joshua": "Joshua standing firm on a rise with a plain bronze sword lowered and cloak flying, the camp and the land of Canaan spread behind him in morning light; steadfast leader.",
+        "be_strong_and_very_courageous": "Joshua alone at night by a small lamp with an open scroll on his knees, lifting his face as warm light falls on him, the dark river and far hills ahead; courage from a promise.",
+        "rahab": "Rahab, a dark-haired woman in a colorful robe, leaning from a window high in the city wall, letting down a scarlet cord, two men slipping away below in the moonlight.",
+        "crossing_the_jordan": "Priests carrying the golden ark stand in the middle of a dry riverbed while the flooding river heaps up like a wall far upstream, the people crossing, twelve men shouldering twelve large stones.",
+        "commander_of_yahwehs_army": "A radiant warrior with a drawn sword of light standing before the walls of Jericho at dawn, Joshua fallen on his face with sandals removed beside him; holy encounter.",
+        "fall_of_jericho": "Seven priests blowing ram's horn trumpets before the ark while the great walls of Jericho crack and tumble outward in clouds of dust, people raising a shout; triumphant, no casualties shown.",
+        "achan": "A troubled man at night kneeling inside his tent, lifting a floor mat to hide a fine striped Babylonian robe, silver coins and a golden bar in a hole, lamp casting a long shadow; guilt.",
+        "gibeonites": "A group of weary-looking travelers in patched sandals and worn cloaks showing cracked wineskins, old sacks and moldy bread to Joshua and the elders at the camp; a clever disguise.",
+        "sun_stands_still": "Joshua with raised hand under a sky where the blazing sun hangs still on one side and the pale moon on the other over a valley, great hailstones falling in the distance; cosmic moment.",
+        "caleb_claims_hebron": "An old but powerful warrior Caleb with a silver beard and strong arms, pointing up toward the rugged hill country and city of Hebron, speaking to Joshua; vigor at eighty-five.",
+        "dividing_the_land": "Joshua and the high priest casting lots over a large painted map-like cloth of hills and rivers spread on a table, tribal elders gathered around; inheritance.",
+        "altar_of_witness": "A large impressive stone altar standing on the banks of the Jordan, two groups of tribesmen on opposite sides talking earnestly with open hands; misunderstanding turned to peace.",
+        "choose_this_day": "Old Joshua standing beside a great stone under a large oak at Shechem, speaking to the gathered tribes, his family standing with him; a clear choice."
+      }
+    },
+    "judges": {
+      "setting": "Setting: the book of Judges, the early Iron Age hill country of Israel: stone villages, threshing floors, winepresses, olive groves, wooded valleys, Philistine towns in the lowlands with plumed warriors. Simple wool tunics and striped cloaks, bronze and early iron weapons of plain design. God is never shown as a person, only as light. Palette: deep olive, ochre, wine red, stormy blue; rugged and dramatic; never gory, no wounds, no nudity.",
+      "scenes": {
+        "the_cycle_of_the_judges": "A great circular composition showing a village turning to small idols, then enemies on the hills, then people crying to heaven, then a rescuer rising with a ray of light; a repeating wheel of seasons.",
+        "othniel": "Othniel, a young strong warrior with a short beard, standing at the head of villagers on a hill at dawn with a plain spear, peaceful fields stretching behind him.",
+        "ehud": "Ehud, a left-handed man with a calm determined face, walking out of a stone palace doorway into the hills and blowing a ram's horn to summon his people; tension, no violence shown.",
+        "shamgar": "Shamgar, a burly farmer gripping a long wooden ox goad, standing protectively between his oxen and distant raiders on an empty road; humble courage.",
+        "deborah": "Deborah, a dignified woman in a flowing robe, seated under a tall palm tree giving judgment to people, then pointing toward the mountain as a captain with armor listens; wisdom and authority.",
+        "jael": "Jael, a calm woman in desert robes standing at the flap of her goat-hair tent holding a bowl of milk, a mallet and wooden tent peg lying on a stool beside her, storm clouds and distant chariots; suspense, no violence.",
+        "gideon": "Gideon, a young man threshing wheat hidden in a stone winepress, looking up startled as a gentle radiant angel sits under an oak beside him; a reluctant call.",
+        "gideons_three_hundred": "Three hundred men on a dark hillside at night breaking clay jars to reveal blazing torches and blowing ram's horns, the enemy camp in confusion far below; dramatic light.",
+        "abimelech": "An ambitious man with a cold face crowned by a great oak pillar at Shechem while a lone brother on a distant mountain top calls out a parable, a thornbush in the foreground; warning.",
+        "jephthah": "A rugged warrior returning home tearing his robe in grief as his young daughter comes out of the doorway dancing with a hand drum; sorrow dawning on both faces; restrained and tender.",
+        "manoahs_wife": "A married couple kneeling beside a stone with a small offering as a radiant angel rises in the flame toward the sky; wonder and promise.",
+        "samson": "Samson, a powerfully built man with seven long braids, gripping two great stone pillars of a Philistine temple with head lifted in prayer, dust beginning to fall; climactic, no casualties shown.",
+        "delilah": "Delilah, an elegant woman with jeweled headband, sitting by lamplight stroking the long braids of a sleeping strong man resting his head on her lap, a shadow of soldiers behind a curtain; betrayal, modest.",
+        "micah_and_the_danites": "A household shrine with a silver idol and a young hired Levite in priestly garb, while armed tribesmen at the door carry the idol away on a journey north; disorder.",
+        "outrage_at_gibeah": "The tribes of Israel gathered in mourning at a stone altar, men weeping with bowed heads and torn cloaks under a heavy gray sky; grief and lament only, no violence."
+      }
+    },
+    "1samuel": {
+      "setting": "Setting: the book of 1 Samuel, early Iron Age Israel: the sanctuary at Shiloh, stone hill villages, sheepfolds, the valley of Elah, Philistine cities and feathered-helmet warriors, caves in the Judean wilderness. Samuel as an old man has long white hair and a plain mantle; Saul is very tall, head and shoulders above others, with a dark beard, crimson cloak and spear; young David is a ruddy youth with curly auburn hair and a simple shepherd tunic. God is never shown as a person, only as light. Palette: olive, wheat gold, crimson, cave shadow blue; vivid and human; never gory.",
+      "scenes": {
+        "hannah": "Hannah, a young woman in a blue headcloth, kneeling in the sanctuary at Shiloh praying silently with tears, lips moving, lamplight around her, an old priest watching from his seat by the doorpost.",
+        "eli_and_his_sons": "A very old heavy priest with dim eyes seated on a chair by the gate, listening anxiously for news, while his two sons in priestly robes carry the ark away in the distance; foreboding.",
+        "samuel": "A small boy Samuel in a linen ephod waking on his mat in the dim sanctuary beside a glowing lamp and the ark, sitting up to listen with wonder as soft light fills the room.",
+        "ark_among_the_philistines": "Inside a Philistine temple a great idol statue lies toppled face down before the golden ark, morning light through the doorway, startled priests at the threshold.",
+        "israel_demands_a_king": "Elders crowding around old Samuel at his house, gesturing insistently toward distant neighboring kings with crowns and chariots, Samuel's face troubled.",
+        "saul": "Saul, very tall and handsome with a crimson cloak, standing head and shoulders above a cheering crowd beside baggage where he had hidden, as Samuel presents him.",
+        "saul_rejected": "Samuel turning away as Saul grasps the hem of his robe and it tears, sheep and oxen crowded behind the king; regret and judgment.",
+        "jonathan": "Jonathan, a noble young prince, giving his own robe, sword and bow to the shepherd David in a moment of covenant friendship, clasping forearms.",
+        "samuel_anoints_david": "Old Samuel pouring oil from a horn on the head of a kneeling ruddy shepherd boy among his tall brothers at Bethlehem, a warm light descending.",
+        "david_and_goliath": "The young shepherd David whirling a sling, facing a towering armored giant with a huge spear and bronze helmet across a dry valley, armies watching on the hills; electric tension, the moment before the stone flies.",
+        "saul_jealous_of_david": "Women dancing with tambourines welcoming a young hero, while a tall king in crimson watches from a window gripping his spear with a dark jealous look.",
+        "michal": "Michal, a young princess, lowering David by a rope through a window at night, anxious and brave, a statue covered with a blanket on the bed behind her.",
+        "ahimelech_and_nob": "A kindly priest at a small sanctuary handing holy loaves and a great sword wrapped in cloth to a hungry young fugitive, a suspicious man watching from the shadows.",
+        "abigail": "Abigail, a wise and graceful woman, kneeling on a mountain path before armed David and his men, offering donkeys laden with bread, raisins and fig cakes; peace averting bloodshed.",
+        "david_spares_saul": "In a dim cave David crouches with a small knife holding a cut corner of a royal robe while the king rests unaware near the bright cave mouth; mercy.",
+        "the_medium_of_endor": "A disguised tall king seated by a low fire in a dark room at night, a woman startled as a pale mist forms the faint shape of an old robed prophet; eerie, restrained.",
+        "ziklag_and_strength": "David standing alone beside the smoking ruins of a town at dusk, then lifting his face to heaven with resolve while a priest holds the sacred ephod; hope amid loss.",
+        "death_of_saul": "A wounded tall king's crown and armlet lying beside a fallen shield and broken spear on a windswept mountain at dusk, distant figures mourning; no body, no blood."
+      }
+    },
+    "2samuel": {
+      "setting": "Setting: the book of 2 Samuel, the reign of David: Hebron, the stone city of Jerusalem on its ridge, a palace of cedar with rooftop terraces, the ark in a tent, forests and valleys, royal armies. David is a mature man with an auburn beard touched with grey, a deep blue royal robe and a thin gold crown; Joab is a hard-faced commander with a scarred bronze breastplate; Nathan is a lean prophet with a grey beard and brown mantle. God is never shown as a person, only as light. Palette: royal blue, cedar brown, gold, olive, storm grey; dramatic and humane; never gory, always modest.",
+      "scenes": {
+        "lament_for_saul_and_jonathan": "David sitting on a rock with a small harp, weeping, a bow and a royal shield laid on the ground before him, mountains darkening at evening.",
+        "david_king_of_israel": "King David anointed before the elders of all the tribes, standing on stone steps with a harp beside his throne, the city of Jerusalem rising behind him in morning gold.",
+        "abner": "Abner, a seasoned army commander with a grey-streaked beard and plumed helmet, pausing at a city gate at dusk as a shadow approaches behind a pillar; unease, no violence.",
+        "joab": "Joab, a stern commander, standing before two lines of soldiers on a ridge, gripping his sword hilt, resolute and ruthless look.",
+        "ark_comes_to_jerusalem": "David in a simple white linen ephod dancing with all his might before the golden ark carried on poles, people with trumpets and tambourines, a woman watching from a high window.",
+        "davidic_covenant": "King David sitting humbly in wonder before the tent of the ark at night, a radiant line of light stretching forward into the stars like a house that lasts forever, the prophet Nathan at the door.",
+        "mephibosheth": "A young man with crutches being welcomed to a royal table by the king, who pulls out a seat for him among the princes; kindness.",
+        "bathsheba": "Bathsheba, a dignified young woman fully dressed in a long modest robe and veil, standing by a lamp at her window looking out with a troubled sorrowful face, a distant palace rooftop in the dusk.",
+        "uriah_the_hittite": "A loyal soldier in armor sleeping on his cloak at the palace gate with his sword beside him, refusing to go home, a sealed scroll lying on a table above in the lamplight.",
+        "nathan_you_are_the_man": "The prophet Nathan pointing directly at the seated king, who recoils in shock, a small lamb drawn in a faint vision behind them; confrontation.",
+        "tamar_davids_daughter": "A young princess in a long richly colored robe with sleeves, ashes on her head and her hand upon it, walking alone through a palace corridor in grief, soft light falling on her; dignified, respectful, no other person.",
+        "absalom": "Absalom, a strikingly handsome prince with very long thick flowing hair, standing by the city gate with chariot and runners, embracing petitioners to win their hearts.",
+        "ahithophel_and_hushai": "Two elderly counselors on opposite sides of a young rebel prince on a throne, one calm and sharp, the other gesturing persuasively with a map; a battle of advice.",
+        "o_absalom_my_son": "David alone in an upper room above a city gate covering his face and weeping, one hand reaching toward an empty chair, through the window a great oak forest in the distance.",
+        "shimei_curses_david": "A furious man on a rocky hillside throwing stones and dust toward a weary barefoot king walking with covered head, a soldier eager to act held back by the king's raised hand.",
+        "famine_and_the_gibeonites": "A grieving mother keeping watch on a rock with sackcloth spread, waving away birds under a parched sky as long-awaited rain begins to fall; no bodies shown.",
+        "davids_song_of_deliverance": "Old David singing with his harp on a high crag like a fortress, storm clouds parting and light breaking down to lift him from deep waters below.",
+        "davids_mighty_men": "Three brave warriors pouring out water from a helmet-shaped vessel offered before their king, who lifts it as a sacred gift; loyalty by a well at dawn.",
+        "census_and_the_threshing_floor": "King David kneeling by a new stone altar on a wheat threshing floor on the hill above Jerusalem, oxen and a farmer nearby, a shining angel sheathing a sword of light in the sky."
+      }
+    },
+    "1kings": {
+      "setting": "Setting: the book of 1 Kings, from Solomon's golden reign to the divided kingdom: Jerusalem with its new temple of cedar and gold, ivory throne halls, northern hill cities, Mount Carmel above the sea, dry brooks and wilderness. Young Solomon has a neat dark beard and purple-and-gold robes; Elijah is rugged with wild dark-grey hair and beard, a rough camel-hair garment and a wide leather belt; King Ahab has a black pointed beard and dark red robes; Queen Jezebel wears rich Phoenician purple with heavy gold jewelry. God is never shown as a person, only as fire, cloud or light. Palette: temple gold, cedar, purple, drought ochre, fire orange; grand and dramatic; never gory.",
+      "scenes": {
+        "adonijah_and_the_succession": "A proud young prince riding a chariot with fifty runners at a feast, while in the distance trumpets announce another anointing by a spring and he turns in alarm.",
+        "solomons_wisdom": "Young King Solomon on his throne with a thoughtful face, two women before him, one reaching out in desperate love toward a swaddled baby held by a guard; wisdom and compassion, no weapon raised.",
+        "the_temple_built": "The magnificent new temple of pale stone, cedar and gold rising on the hill with two tall bronze pillars, workers lifting beams, a huge bronze basin on twelve oxen; glory.",
+        "solomons_dedication_prayer": "Solomon kneeling with hands spread toward heaven on a bronze platform before the temple, a luminous cloud filling the doorway, a great assembly bowing.",
+        "queen_of_sheba_visits": "A regal queen in vivid silks arriving with a caravan of camels bearing spices, gold and gems into a dazzling throne hall, amazed expression before the king.",
+        "solomons_fall": "An aging Solomon in heavy robes offering incense before shadowy foreign idols on a hill, the temple gleaming behind him and growing dim; melancholy.",
+        "rehoboam_and_the_division": "A young arrogant king on a throne beside laughing young advisers, old counselors turning away sadly, a crowd of tribesmen walking off toward the hills.",
+        "jeroboam_and_the_golden_calves": "A new king standing before two golden calf statues on stone altars, raising incense as people bow, a fork in the road behind toward Jerusalem left empty.",
+        "the_man_of_god_from_judah": "A traveling prophet crying out toward a stone altar that splits, spilling ashes, while the king's outstretched hand stiffens; a donkey waiting on the road.",
+        "ahab": "King Ahab in dark red robes slumped moodily on an ivory throne with a Baal idol in shadow behind him, a drought-cracked landscape through the window.",
+        "jezebel": "Queen Jezebel in Phoenician purple and heavy gold holding a royal seal over a clay letter by lamplight, cold calculating eyes; menace.",
+        "elijah_the_tishbite": "The rugged prophet Elijah sitting beside a narrow brook in a rocky ravine as black ravens fly to him carrying bread.",
+        "widow_of_zarephath": "A poor widow in her small kitchen looking in amazement into a jar still full of flour and a jug of oil, her little son beside her, the prophet seated at the table.",
+        "obadiah_the_steward": "A palace official secretly carrying bread and water by lamplight into a hidden cave where prophets sit huddled and grateful.",
+        "fire_on_mount_carmel": "On the summit of Mount Carmel a tremendous pillar of fire falls from the sky onto a drenched stone altar, Elijah with raised arms, a crowd falling on their faces, the sea and storm clouds beyond; the most spectacular moment.",
+        "the_still_small_voice": "Elijah at the mouth of a mountain cave wrapping his face in his mantle, after wind, quake and fire have passed, a gentle quiet glow and drifting petals in still air.",
+        "naboths_vineyard": "A humble vineyard owner standing firmly among his vines refusing a bag of silver offered by the king, the palace wall looming behind; justice.",
+        "micaiah_and_ahabs_death": "A lone plain prophet standing before two enthroned kings in armor while many court prophets wave iron horns; he speaks calmly, an arrow-shaped shadow crossing the sky."
+      }
     }
   },
   "variants": {
