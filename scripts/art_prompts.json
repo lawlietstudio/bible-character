@@ -1311,6 +1311,31 @@
         "jerusalem_burned": "Jerusalem burning against a dark sky, the temple wreathed in flames and broken city walls, seen from a distant hill where grieving people in the foreground turn their faces away; sorrowful, no bodies.",
         "jehoiachin_lifted_up": "In a grand Babylonian banquet hall with blue glazed brick, an aging exiled Judean king in new clean robes is welcomed to a seat at the table by the Babylonian king, bread and fruit set before him, a soft ray of hope from a high window."
       }
+    },
+    "1chronicles": {
+      "setting": "Setting: the book of 1 Chronicles, a retelling of Israel's story centred on King David, worship and the coming temple: stone Jerusalem on its hills, Hebron, the tent of the ark with embroidered curtains, Levites in white linen with harps and cymbals. King David has curly reddish-brown hair and a trimmed beard (greying when old), royal blue and gold robes and a simple gold circlet. The ark of the covenant is a gold chest with two winged cherubim carried on poles. God is never shown as a person, only as light, cloud or fire. Palette: warm parchment, temple gold, royal blue, olive green, sunrise rose; reverent, celebratory; never gory, no dead bodies shown.",
+      "scenes": {
+        "genealogy_from_adam": "An elderly scribe by lamplight unrolling a very long parchment scroll, and above him a faint golden procession of generations, from a first couple in a garden through a bearded patriarch under the stars to a young shepherd with a harp; no writing visible.",
+        "jabez": "A humble young man kneeling alone on a hilltop at dawn with both hands raised in earnest prayer, a wide fertile valley and new boundary stones stretching out before him, warm light on his face.",
+        "cried_to_god_in_battle": "Desert warriors with shields and bows on a ridge east of the Jordan lifting their eyes and hands to heaven in the middle of a dust-swept battle, a shaft of light breaking through the clouds.",
+        "asaph_heman_jeduthun": "Three white-robed Levite song leaders with a harp, a lyre and bronze cymbals leading a choir of men and boys singing before the curtained tent of the ark in golden light.",
+        "gatekeepers_of_the_temple": "At sunrise two sturdy Levite gatekeepers in linen pull open the great wooden doors of the sanctuary court with a large bronze key, morning light spilling through.",
+        "saul_dies_unfaithful": "On a bleak mountain ridge at dusk a royal crown, a bent spear and a torn crimson cloak lie abandoned on the rocks while a distant rider looks back in sorrow under a heavy sky.",
+        "david_anointed_at_hebron": "In the hill town of Hebron elders pour oil from a horn over the bowed head of David while a great crowd of all the tribes raises their hands and banners without writing in joyful unity.",
+        "men_of_issachar": "A circle of wise grey-bearded tribal chiefs on a hill at twilight studying the stars and the far road, one pointing toward Hebron, their people listening behind them.",
+        "uzzah_and_the_cart": "A new wooden cart drawn by stumbling oxen on a threshing floor, the gold ark tilting, a man reaching out his hand toward it as a blinding white light flares, musicians behind stopping in shock.",
+        "obed_edom_blessed": "A peaceful family courtyard where the covered ark rests under an awning, the head of the house kneeling in gratitude while his many children play, grapevines heavy with fruit and full grain jars around them.",
+        "levites_bear_the_ark": "A joyful procession of Levites carrying the gold ark on poles upon their shoulders toward Jerusalem, trumpeters and cymbal players around them, David dancing in a simple linen robe.",
+        "davids_song_of_thanks": "David in linen lifting his arms in song before the tent of the ark at sunset, the whole crowd answering, and in the sky trees, sea waves and hills seeming to rejoice.",
+        "god_will_build_your_house": "At night King David sits in awe on the floor before the curtained ark tent, above him a vision of golden light forming the shape of a great royal house and a line of crowns descending into the future.",
+        "david_wins_wherever_he_goes": "King David returning victorious at the head of his soldiers through a city gate, captured golden shields carried behind him to be set apart, people cheering.",
+        "satan_incites_the_census": "King David at a table covered with tally tokens and unrolled lists, a dark shadow looming and whispering behind his shoulder while his troubled general gestures in protest.",
+        "ornan_the_jebusite": "On a hilltop threshing floor David kneels before a new stone altar as fire descends from the sky upon the offering, the farmer and his sons watching in awe beside sheaves and oxen, a radiant angel sheathing a sword above.",
+        "preparing_for_the_temple": "An aged King David walking among huge stacks of cedar logs, cut white stones, bronze ingots and chests of gold and silver, gesturing to masons and leaders who bring their own gifts gladly.",
+        "charge_to_solomon_be_strong": "The aged King David placing both hands on the shoulders of his young son Solomon before the assembled leaders, the son looking up with resolve.",
+        "pattern_by_the_spirit": "David and young Solomon bent over a large unrolled architectural plan of the temple on a table, a soft heavenly light tracing golden lines of pillars and cherubim above the parchment; no writing.",
+        "all_things_come_from_you": "The aged King David standing with open hands raised in prayer before a great assembly and piles of freely given offerings, a shaft of golden light pouring down, the people bowing; the most majestic moment."
+      }
     }
   },
   "variants": {
