@@ -116,7 +116,7 @@ CARDS.forEach((c) => {
   } else if (c.names && !enOnlyCard) {
     const seen = new Set();
     for (const [chNo, chap] of Object.entries(TEXT[c.book]))
-      for (const v of Object.values(chap)) if (c.names.some((nm) => v.zh.includes(nm))) { n++; seen.add(+chNo); }
+      for (const v of Object.values(chap)) if (c.names.some((nm) => (c.notNames || []).reduce((s, w) => s.split(w).join(""), v.zh).includes(nm))) { n++; seen.add(+chNo); }   // notNames: longer words that contain the name
     const missing = [...seen].filter((x) => !c.ch.includes(x));
     if (missing.length) warn(id, `name appears in chapters ${missing.join(",")} but card.ch is ${c.ch.join(",")}`);
   } else {

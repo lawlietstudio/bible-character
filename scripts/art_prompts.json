@@ -1285,6 +1285,32 @@
         "naboths_vineyard": "A humble vineyard owner standing firmly among his vines refusing a bag of silver offered by the king, the palace wall looming behind; justice.",
         "micaiah_and_ahabs_death": "A lone plain prophet standing before two enthroned kings in armor while many court prophets wave iron horns; he speaks calmly, an arrow-shaped shadow crossing the sky."
       }
+    },
+    "2kings": {
+      "setting": "Setting: the book of 2 Kings, the last centuries of Israel and Judah: stone hill towns, the walled cities of Samaria and Jerusalem, Solomon's temple, the Jordan valley, besieging Assyrian and Babylonian armies. The prophet Elisha is bald with a full dark-brown beard, a plain earth-brown robe and a wooden staff; Elijah is rugged with wild dark-grey hair and beard, a rough camel-hair garment and a wide leather belt; Judean kings wear deep blue and gold with a simple gold circlet. God is never shown as a person, only as fire, cloud, wind or light. Palette: ochre, olive, deep blue, bronze, ember orange, dusk violet; dramatic but humane; never gory, no dead bodies shown.",
+      "scenes": {
+        "elijah_taken_up": "Beside the Jordan, the grey-bearded prophet Elijah rises into the sky inside a golden whirlwind, a chariot and horses made of fire sweeping between him and the bald prophet Elisha, who reaches upward as a rough mantle drifts down toward him.",
+        "elisha": "The bald bearded prophet Elisha standing at the bank of the Jordan, holding up the rough mantle of his master as the river parts before him in two walls of water, morning light on his determined face.",
+        "widows_jar_of_oil": "Inside a humble stone house behind a closed door, a widow pours golden oil from one small jar into a large clay vessel while her two young sons bring more empty jars, dozens of full vessels gleaming around them.",
+        "shunammite_woman": "In a small rooftop room furnished with a bed, table, chair and lampstand, a dignified woman in a fine woven robe embraces her young son who has just opened his eyes, the bald prophet Elisha smiling quietly beside them.",
+        "captive_girl_of_israel": "A small girl of about ten in a modest servant's tunic speaking earnestly and hopefully to a kneeling Syrian noblewoman in a richly decorated Damascus house, warm window light.",
+        "naaman": "A Syrian general waist deep in the Jordan river, wearing a modest linen tunic, rising from the water and looking at his healed clean arms with astonished joy, his chariot and servants waiting on the bank.",
+        "gehazi": "A furtive servant on a dusty road hugging two heavy bags of silver and two folded fine garments, glancing back over his shoulder with a guilty expression, his long shadow stretching behind him.",
+        "chariots_of_fire_at_dothan": "Dawn at the small hill town of Dothan: an astonished young servant and the calm bald prophet Elisha on the wall, the surrounding mountains filled with radiant horses and chariots of fire, a dark enemy army small in the valley below.",
+        "lepers_bring_good_news": "At twilight four ragged outcasts wrapped in cloth stand amazed in a deserted military camp of tents, food, golden cups and fine clothes left everywhere, the walls of a starving city behind them.",
+        "hazael": "A Syrian courtier with a sharp beard and dark ambitious eyes standing before the bald prophet Elisha, who weeps; behind the courtier an empty royal throne under a dim red sky.",
+        "jehu": "A fierce bearded commander driving a war chariot at furious speed across a plain, horses straining, dust billowing, a watchman tower in the distance.",
+        "joash_hidden_in_the_temple": "Inside the temple courts a seven-year-old boy stands by a great bronze pillar as an elderly priest places a gold crown on his head and hands him a scroll, guards with shields around him and a joyful woman clapping with tears in her eyes.",
+        "fall_of_samaria": "A long line of Israelite families carrying bundles walking away from the hilltop city of Samaria into exile under Assyrian guard, the smoke of the captured city and a dusk sky behind them.",
+        "hezekiah": "King Hezekiah in the temple kneeling and spreading an open letter scroll before the altar, hands raised in earnest prayer, a shaft of light falling upon him.",
+        "rabshakeh": "An arrogant Assyrian officer with a curled beard and tasselled robe shouting up at the walls of Jerusalem with outstretched arm, anxious people watching silently from the battlements.",
+        "deliverance_of_jerusalem": "Night over the sleeping Assyrian war camp outside Jerusalem: a mighty angel of light with great wings sweeps through the sky above the tents like a radiant wind, the holy city safe on its hill.",
+        "manasseh_king_of_judah": "A proud Judean king with a cold expression offering incense at a pagan altar set up in the temple court, carved wooden poles and stars and sun emblems around him, a sickly greenish dusk.",
+        "josiah_finds_the_book": "Young King Josiah standing by a temple pillar reading from a great unrolled scroll to a hushed crowd of elders, priests and families, golden morning light on the scroll.",
+        "huldah": "The prophetess Huldah, a wise middle-aged woman with a veil, seated in her Jerusalem home speaking with calm authority to a priest and royal officials who listen intently, a lamp and a scroll on the table.",
+        "jerusalem_burned": "Jerusalem burning against a dark sky, the temple wreathed in flames and broken city walls, seen from a distant hill where grieving people in the foreground turn their faces away; sorrowful, no bodies.",
+        "jehoiachin_lifted_up": "In a grand Babylonian banquet hall with blue glazed brick, an aging exiled Judean king in new clean robes is welcomed to a seat at the table by the Babylonian king, bread and fruit set before him, a soft ray of hope from a high window."
+      }
     }
   },
   "variants": {

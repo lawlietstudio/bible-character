@@ -120,7 +120,7 @@
     if (BOOK.enOnly && c.enNames) {                       // English-only book: count English name matches
       const res = c.enNames.map(nameRe);
       for (const ch of Object.values(TEXT)) for (const v of Object.values(ch)) if (res.some((re) => re.test(v.en))) n++;
-    } else if (c.names && !BOOK.enOnly) { for (const ch of Object.values(TEXT)) for (const v of Object.values(ch)) if (c.names.some((x) => v.zh.includes(x))) n++; }
+    } else if (c.names && !BOOK.enOnly) { for (const ch of Object.values(TEXT)) for (const v of Object.values(ch)) if (c.names.some((x) => (c.notNames || []).reduce((s, w) => s.split(w).join(""), v.zh).includes(x))) n++; }
     else for (const r of c.passages) n += getVerses(r).length;
     return (mentionCache[c.id] = n);
   }
