@@ -157,7 +157,8 @@ def fetch_book(book: str) -> None:
     out: dict[str, dict[str, str]] = {}
     problems: list[str] = []
     for ch in range(1, chapters + 1):
-        page = get(f"{BASE}{code}{ch:02d}.htm")
+        width = 3 if chapters > 99 else 2                              # ebible names psalm pages PSA001.htm, others GEN01.htm
+        page = get(f"{BASE}{code}{ch:0{width}d}.htm")
         verses = parse_chapter(page)
         want = ref.get(str(ch), [])
         miss = [v for v in want if v not in verses]
