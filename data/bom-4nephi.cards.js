@@ -1,8 +1,7 @@
 // 摩爾門經人物卡 · 尼腓四書 (4 Nephi) — book info + cards.
 // Verse text comes from data/bom-4nephi.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
-// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// where the site knows it; less familiar names are rendered by sound with the English in parentheses.
+// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's official Chinese usage.
 // Flagged rather than decided: the book's picture of a perfectly peaceful society; the miracles; and its account of how the
 // old divisions returned.
 
@@ -20,7 +19,7 @@ window.BOOKS.push({
   chapters: 1,
   fan: ["happiest_people_on_earth", "all_things_in_common", "miracles_of_the_disciples"],
   summary: {
-    zh: "尼腓四書只有一章，卻涵蓋約主後 35 年至 320 年。書中說耶穌離去後，全地人民歸信，凡物公用，沒有爭執，是神手所造最快樂的百姓。約二百年後，驕傲、貴衣和分階層重現，教會與財產分裂，秘密誓約復起。最後亞摩爾頓受聖靈催促，把聖典藏起。這一章快速走過從樂園到崩壞的全程。",
+    zh: "尼腓四書只有一章，卻涵蓋約主後 35 年至 320 年。書中說耶穌離去後，全地人民歸信，凡物公用，沒有爭執，是神手所造最快樂的百姓。約二百年後，驕傲、貴衣和分階層重現，教會與財產分裂，秘密誓約復起。最後阿摩龍受聖靈催促，把聖典藏起。這一章快速走過從樂園到崩壞的全程。",
     en: "4 Nephi is a single chapter covering about AD 35 to 320. After Jesus departs, all the people are converted, hold all things in common and live without contention, “a happier people” could not be. After two hundred years pride, costly dress and class return, property is divided, secret oaths revive, and Ammaron, moved by the Spirit, hides the sacred records. One chapter walks from paradise to collapse."
   },
   outline: [
@@ -232,14 +231,14 @@ window.CARDS.push(
   // ── 006 ──────────────────────────────────────────────────────────────────
   {
     id: "ammaron_hides_the_records", book: "bom-4nephi", no: 6, kind: "person", type: "faith", rarity: 2,
-    zh: "亞摩爾頓藏典", en: "Ammaron Hides the Records",
+    zh: "阿摩龍藏典", en: "Ammaron Hides the Records",
     tag: { zh: "為後世保存", en: "Kept for Later Days" },
     role: { zh: "末後的記錄守護者（1:47-49）", en: "The last keeper of the chapter (1:47–49)" },
     ch: [1],
     passages: ["1:47-49"],
     moves: [
       { zh: "聖靈催促", en: "Constrained by the Spirit", ref: "1:48",
-        dzh: "亞摩爾頓受聖靈催促，把歷代聖典都藏起來。",
+        dzh: "阿摩龍受聖靈催促，把歷代聖典都藏起來。",
         den: "Ammaron, being constrained by the Holy Ghost, did hide up the records which were sacred" },
       { zh: "留待將來", en: "That They Might Come Again", ref: "1:49",
         dzh: "他為主藏起它們，使日後能重現給雅各家的餘民。",
@@ -250,7 +249,7 @@ window.CARDS.push(
       { k: "identity", zh: "後來交託給年幼的摩爾門", en: "Later entrusts the boy Mormon" }
     ],
     lesson: {
-      zh: "當世風日下，亞摩爾頓做他能做的事：保存記錄，留給看得見的下一代。環境不好時，仍可以為將來留下些甚麼。",
+      zh: "當世風日下，阿摩龍做他能做的事：保存記錄，留給看得見的下一代。環境不好時，仍可以為將來留下些甚麼。",
       en: "As things darken, Ammaron does what he can: preserve the record for a generation that may see. In bad times one can still leave something for later."
     },
     quote: { ref: "1:49",

@@ -20,7 +20,7 @@ window.BOOKS.push({
   chapters: 22,
   fan: ["nephi", "lehi", "tree_of_life"],
   summary: {
-    zh: "根據書中的敘述，尼腓一書的故事始於約主前 600 年的耶路撒冷：先知李海在異象中得知這城將被毀，奉命帶著家人逃進曠野。他的小兒子尼腓是全書的作者，他與兄長們回耶路撒冷取得載有聖經經文的銅頁片，又接來以實瑪利一家。曠野中，李海看見生命樹的異象，尼腓也蒙神啟示看見更多；他們靠著利阿賀拿（一個像指南針的銅球）前行，經過饑餓、折斷的弓與兄長們的埋怨，終於在豐盛之地造了一艘船，渡海到達「應許地」。書中不斷出現的主題是：信靠主所吩咐的事、家人之間的衝突與寬恕，以及「主所吩咐的，祂必預備道路」（3:7）。",
+    zh: "根據書中的敘述，尼腓一書的故事始於約主前 600 年的耶路撒冷：先知李海在異象中得知這城將被毀，奉命帶著家人逃進曠野。他的小兒子尼腓是全書的作者，他與兄長們回耶路撒冷取得載有聖經經文的銅頁片，又接來以實瑪利一家。曠野中，李海看見生命樹的異象，尼腓也蒙神啟示看見更多；他們靠著利阿賀拿（一個像指南針的銅球）前行，經過饑餓、折斷的弓與兄長們的埋怨，終於在滿地富造了一艘船，渡海到達「應許地」。書中不斷出現的主題是：信靠主所吩咐的事、家人之間的衝突與寬恕，以及「主所吩咐的，祂必預備道路」（3:7）。",
     en: "According to the book’s own account, 1 Nephi begins in Jerusalem around 600 BC: the prophet Lehi learns in a vision that the city will be destroyed and is told to take his family into the wilderness. His younger son Nephi, the book’s author, returns with his brothers to obtain the brass plates, which carry scripture, and to bring Ishmael’s family along. In the wilderness Lehi sees the vision of the tree of life and Nephi is shown more; guided by the Liahona, a compass-like brass ball, they endure hunger, a broken bow and their older brothers’ complaints, until at Bountiful Nephi builds a ship and they cross the sea to “the promised land.” Recurring themes are trusting what the Lord commands, conflict and forgiveness within a family, and “the Lord giveth no commandments … save he shall prepare a way” (3:7)."
   },
   outline: [
@@ -316,7 +316,7 @@ window.CARDS.push(
       { k: "weakness", zh: "以實瑪利在曠野中去世，女兒們哀痛，並也埋怨（16:34-35）", en: "Ishmael dies in the wilderness; his daughters mourn and also murmur (16:34–35)" }
     ],
     lesson: {
-      zh: "李海一家與以實瑪利一家，是這場旅程的兩個家族：主吩咐尼腓與兄長們回耶路撒冷，把以實瑪利和他的家人接來（7:2），「主軟化了他們的心」，他們就上了路（7:4）。後來，尼腓與兄長們娶了以實瑪利的女兒，卓倫娶了她的長女（7:6）。在曠野中，當兄長們想殺尼腓，是「以實瑪利的一個女兒、她的母親和一個兒子」替他求情（7:19）。以實瑪利在曠野去世，埋在一個叫拿含的地方（16:34）；他的女兒們哀痛，並說了埋怨的話。這個家族，是這個新民族的共同祖先之一。",
+      zh: "李海一家與以實瑪利一家，是這場旅程的兩個家族：主吩咐尼腓與兄長們回耶路撒冷，把以實瑪利和他的家人接來（7:2），「主軟化了他們的心」，他們就上了路（7:4）。後來，尼腓與兄長們娶了以實瑪利的女兒，卓倫娶了她的長女（7:6）。在曠野中，當兄長們想殺尼腓，是「以實瑪利的一個女兒、她的母親和一個兒子」替他求情（7:19）。以實瑪利在曠野去世，埋在一個叫奈洪的地方（16:34）；他的女兒們哀痛，並說了埋怨的話。這個家族，是這個新民族的共同祖先之一。",
       en: "Lehi’s family and Ishmael’s family are the two families of this journey: the Lord commands Nephi and his brothers to return to Jerusalem and bring Ishmael’s family (7:2), “the Lord did soften the heart of Ishmael” and they set out (7:3–4). Later Nephi and his brothers marry Ishmael’s daughters, and Zoram marries the eldest (7:6). In the wilderness, when the brothers want to kill Nephi, it is “one of the daughters of Ishmael, … her mother, and one of the sons of Ishmael” who plead for him (7:19). Ishmael dies and is buried at a place called Nahom (16:34); his daughters mourn and also murmur. This household is one of the common ancestors of the new people."
     },
     quote: { ref: "7:19",
@@ -324,11 +324,11 @@ window.CARDS.push(
       en: "did plead with my brethren, insomuch that they did soften their hearts" },
     keyVerses: ["7:2", "7:3", "7:4", "7:5", "7:6", "7:19", "16:7", "16:34", "16:35"],
     intro: {
-      zh: "「主軟化了以實瑪利和他全家的心。」（7:3）這個以實瑪利與創世記中的以實瑪利同名，但不是同一個人；書中說他是耶路撒冷的人，並說他是以法蓮的後裔（尼腓二書的後文也有提到）。拿含這個地名（16:34），常被連到阿拉伯半島南部的一個地名，這是教內外學者常談論的一個點。",
+      zh: "「主軟化了以實瑪利和他全家的心。」（7:3）這個以實瑪利與創世記中的以實瑪利同名，但不是同一個人；書中說他是耶路撒冷的人，並說他是以法蓮的後裔（尼腓二書的後文也有提到）。奈洪這個地名（16:34），常被連到阿拉伯半島南部的一個地名，這是教內外學者常談論的一個點。",
       en: "“The Lord did soften the heart of Ishmael, and also his household” (7:3). This Ishmael shares a name with the Ishmael of Genesis but is not the same person; the book describes him as a man of Jerusalem. “Nahom” (16:34) has often been linked with a place name in southern Arabia, a point discussed by scholars both inside and outside the tradition."
     },
     tip: {
-      zh: "這個以實瑪利與創世記中的以實瑪利同名，但不是同一個人；「拿含」常被連到阿拉伯半島南部的一個地名，教內外學者都常談論。",
+      zh: "這個以實瑪利與創世記中的以實瑪利同名，但不是同一個人；「奈洪」常被連到阿拉伯半島南部的一個地名，教內外學者都常談論。",
       en: "This Ishmael shares a name with Genesis’s but is a different person; “Nahom” has often been linked with a place name in southern Arabia, discussed by scholars inside and outside the tradition."
     },
     related: ["zoram", "sariah", "nephi", "laman_and_lemuel"]
@@ -573,7 +573,7 @@ window.CARDS.push(
     id: "building_the_ship", book: "bom-1nephi", no: 14, kind: "other", type: "power", rarity: 4,
     zh: "造船", en: "Building the Ship",
     tag: { zh: "若神吩咐我做一切事，我就能做", en: "If God Had Commanded Me to Do All Things I Could Do Them" },
-    role: { zh: "豐盛之地的工程（17:7-55；18:1-4）", en: "The project at Bountiful (17:7–55; 18:1–4)" },
+    role: { zh: "滿地富的工程（17:7-55；18:1-4）", en: "The project at Bountiful (17:7–55; 18:1–4)" },
     ch: [17, 18],
     passages: ["17:7-15", "17:46-55", "18:1-4"],
     moves: [
@@ -589,7 +589,7 @@ window.CARDS.push(
       { k: "weakness", zh: "兄長們譏笑他：他不知道怎麼造船（17:17-18）", en: "His brothers mock him: he knows nothing of shipbuilding (17:17–18)" }
     ],
     lesson: {
-      zh: "在豐盛之地，主吩咐尼腓造一艘船。他的第一個反應，是一個很實際的問題：「主啊，我要到哪裡找礦石來熔，做造船的工具？」（17:9）主指示了；兄長們則嘲笑他：他不懂造船，他是個瘋子（17:17-18）。尼腓回答他們：「如果神吩咐我做一切事，我都能做」（17:50）。他向主求問，主「不時指示我該怎樣處理木材」（18:1）。他的造船方式，「不是照世人所學的方式」（18:2）。書中描寫了一個人把信心與工作連在一起的樣子：不是等待奇蹟，而是上山禱告、下山做事，一點一點造成。",
+      zh: "在滿地富，主吩咐尼腓造一艘船。他的第一個反應，是一個很實際的問題：「主啊，我要到哪裡找礦石來熔，做造船的工具？」（17:9）主指示了；兄長們則嘲笑他：他不懂造船，他是個瘋子（17:17-18）。尼腓回答他們：「如果神吩咐我做一切事，我都能做」（17:50）。他向主求問，主「不時指示我該怎樣處理木材」（18:1）。他的造船方式，「不是照世人所學的方式」（18:2）。書中描寫了一個人把信心與工作連在一起的樣子：不是等待奇蹟，而是上山禱告、下山做事，一點一點造成。",
       en: "At Bountiful the Lord commands Nephi to build a ship. His first response is a practical question: “Lord, whither shall I go that I may find ore to molten, that I may make tools to construct the ship?” (17:9). The Lord shows him; his brothers mock him as a fool who knows nothing of shipbuilding (17:17–18). Nephi answers them, “If God had commanded me to do all things I could do them” (17:50). He asks the Lord, who “did show me from time to time after what manner I should work the timbers” (18:1). He builds it “not after the manner learned by men” (18:2). The book pictures a man joining faith to work: not waiting for a miracle but going up the mountain to pray, coming down to work, building bit by bit."
     },
     quote: { ref: "17:50",
@@ -597,11 +597,11 @@ window.CARDS.push(
       en: "If God had commanded me to do all things I could do them" },
     keyVerses: ["17:8", "17:9", "17:17", "17:50", "17:51", "18:1", "18:2", "18:3"],
     intro: {
-      zh: "「若神吩咐我做一切事，我就能做。」（17:50）造船的故事與聖經的挪亞方舟有呼應，也與尼腓回應兄長們的長篇話（17:23-47，重述出埃及的歷史）連在一起。豐盛之地的位置，書中只說在曠野的海邊；學者與信徒有各種推測。",
+      zh: "「若神吩咐我做一切事，我就能做。」（17:50）造船的故事與聖經的挪亞方舟有呼應，也與尼腓回應兄長們的長篇話（17:23-47，重述出埃及的歷史）連在一起。滿地富的位置，書中只說在曠野的海邊；學者與信徒有各種推測。",
       en: "“If God had commanded me to do all things I could do them” (17:50). The shipbuilding story echoes Noah’s ark in the Bible and is joined to Nephi’s long reply to his brothers (17:23–47), which retells the Exodus. The book says only that Bountiful lay by the sea at the end of the wilderness journey; believers and scholars have various proposals."
     },
     tip: {
-      zh: "造船的故事與聖經的挪亞方舟有呼應；尼腓回應兄長們的長篇話（17:23-47）重述了出埃及的歷史；豐盛之地的位置書中只說在海邊，各種推測都沒有定論。",
+      zh: "造船的故事與聖經的挪亞方舟有呼應；尼腓回應兄長們的長篇話（17:23-47）重述了出埃及的歷史；滿地富的位置書中只說在海邊，各種推測都沒有定論。",
       en: "The shipbuilding story echoes Noah’s ark; Nephi’s long reply (17:23–47) retells the Exodus; the book only says Bountiful was by the sea, and the various proposals remain unsettled."
     },
     related: ["nephi", "i_will_go_and_do", "storm_on_the_great_deep", "liahona"]

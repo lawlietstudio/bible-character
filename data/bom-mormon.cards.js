@@ -1,8 +1,7 @@
 // 摩爾門經人物卡 · 摩爾門書 (Mormon) — book info + cards.
 // Verse text comes from data/bom-mormon.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
-// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// where the site knows it; less familiar names are rendered by sound with the English in parentheses.
+// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's official Chinese usage.
 // Flagged rather than decided: the war of extinction and its heavy descriptions (kept brief and without gore); the
 // judgments the book attributes to God; and Moroni’s warnings to a later age.
 
@@ -20,7 +19,7 @@ window.BOOKS.push({
   chapters: 9,
   fan: ["mormons_lament_over_the_fallen", "moroni_left_alone", "god_of_miracles_today"],
   summary: {
-    zh: "摩爾門書記載約主後 320 年至 400 年。少年摩爾門受託保管聖典，十六歲統領軍隊。他目睹民族在戰爭中走向覆滅，曾拒絕領軍，後又出於愛而回來。在古摩拉山最後一戰後，他哀嘆族人拒絕耶穌。最後兩章由兒子摩羅乃續寫，孤身一人向後世讀者說話，提醒神蹟和信心的神並沒有改變。全書沉重，卻以呼召與盼望收尾。",
+    zh: "摩爾門書記載約主後 320 年至 400 年。少年摩爾門受託保管聖典，十六歲統領軍隊。他目睹民族在戰爭中走向覆滅，曾拒絕領軍，後又出於愛而回來。在克謨拉山最後一戰後，他哀嘆族人拒絕耶穌。最後兩章由兒子摩羅乃續寫，孤身一人向後世讀者說話，提醒神蹟和信心的神並沒有改變。全書沉重，卻以呼召與盼望收尾。",
     en: "Mormon covers about AD 320 to 400. The boy Mormon is charged with the records and leads an army at sixteen; he watches his people’s war toward ruin, once refuses to command, then returns out of love. After the last battle at Cumorah he laments that they rejected Jesus. His son Moroni finishes the last two chapters alone, telling later readers that the God of miracles has not changed. It is a heavy book that ends with a call and hope."
   },
   outline: [
@@ -29,7 +28,7 @@ window.BOOKS.push({
     { zh: "悔改的呼召與拒絕領軍", en: "Call to repent; refusal to lead" },
     { zh: "惡罰惡", en: "The wicked punish the wicked" },
     { zh: "再次領軍與寫記錄", en: "Returning to lead and writing" },
-    { zh: "古摩拉的最後一戰", en: "The last battle at Cumorah" },
+    { zh: "克謨拉的最後一戰", en: "The last battle at Cumorah" },
     { zh: "向餘民的話", en: "A word to the remnant" },
     { zh: "摩羅乃獨存", en: "Moroni alone" },
     { zh: "神蹟的神", en: "A God of miracles" }
@@ -47,12 +46,12 @@ window.CARDS.push(
     id: "young_mormon_and_ammaron", book: "bom-mormon", no: 1, kind: "person", type: "wisdom", rarity: 3,
     zh: "少年摩爾門", en: "The Boy Mormon",
     tag: { zh: "穩重又觀察敏銳", en: "Sober and Quick to Observe" },
-    role: { zh: "被亞摩爾頓託付聖典的少年（1 章）", en: "A boy entrusted with the records (ch. 1)" },
+    role: { zh: "被阿摩龍託付聖典的少年（1 章）", en: "A boy entrusted with the records (ch. 1)" },
     ch: [1],
     passages: ["1:1-19"],
     moves: [
       { zh: "被看中", en: "Chosen for His Steadiness", ref: "1:2",
-        dzh: "亞摩爾頓見他是個穩重、敏於觀察的孩子。",
+        dzh: "阿摩龍見他是個穩重、敏於觀察的孩子。",
         den: "I perceive that thou art a sober child, and art quick to observe" },
       { zh: "嘗到恩典", en: "Tasting the Goodness", ref: "1:15",
         dzh: "十五歲時他蒙主眷顧，嘗到耶穌的良善。",
@@ -63,7 +62,7 @@ window.CARDS.push(
       { k: "identity", zh: "本書的編輯與命名者", en: "Editor whose name the book bears" }
     ],
     lesson: {
-      zh: "亞摩爾頓看見十歲孩子的特質，吩咐他二十四歲時取出聖典。摩爾門十五歲已被主臨訪。責任常在人成熟之前已被看見。你留意身邊年輕人的哪些好品格？",
+      zh: "阿摩龍看見十歲孩子的特質，吩咐他二十四歲時取出聖典。摩爾門十五歲已被主臨訪。責任常在人成熟之前已被看見。你留意身邊年輕人的哪些好品格？",
       en: "Ammaron sees gifts in a ten-year-old and tells him to fetch the records at twenty-four; at fifteen Mormon is visited by the Lord. Callings are often seen before people are grown. What good do you notice in the young near you?"
     },
     quote: { ref: "1:15",
@@ -279,14 +278,14 @@ window.CARDS.push(
   // ── 007 ──────────────────────────────────────────────────────────────────
   {
     id: "mormon_hides_the_records", book: "bom-mormon", no: 7, kind: "other", type: "harvest", rarity: 4,
-    zh: "古摩拉藏典", en: "The Records at Cumorah",
+    zh: "克謨拉藏典", en: "The Records at Cumorah",
     tag: { zh: "最後的託付", en: "The Last Trust" },
     role: { zh: "決戰前藏起記錄（6 章）", en: "Records hidden before the last battle (ch. 6)" },
     ch: [6],
     passages: ["6:1-6"],
     moves: [
       { zh: "藏於山中", en: "Hid in the Hill", ref: "6:6",
-        dzh: "我把受託的記錄藏在古摩拉山，只把幾頁片交給兒子摩羅乃。",
+        dzh: "我把受託的記錄藏在克謨拉山，只把幾頁片交給兒子摩羅乃。",
         den: "hid up in the hill Cumorah all the records which had been entrusted to me by the hand of the Lord" },
       { zh: "傳給摩羅乃", en: "Passed to Moroni", ref: "6:6",
         dzh: "剩下的幾頁片我交給了兒子摩羅乃。",
@@ -309,7 +308,7 @@ window.CARDS.push(
       en: "A trust hidden in a hill (6:6)."
     },
     tip: {
-      zh: "留意「古摩拉」這個地名。",
+      zh: "留意「克謨拉」這個地名。",
       en: "Note the name Cumorah."
     },
     related: ["mormon_writes_for_the_remnant", "mormons_lament_over_the_fallen"]

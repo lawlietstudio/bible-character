@@ -1,8 +1,7 @@
 // 摩爾門經人物卡 · 以帖書 (Ether) — book info + cards.
 // Verse text comes from data/bom-ether.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
-// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// where the site knows it; less familiar names are rendered by sound with the English in parentheses.
+// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's official Chinese usage.
 // Flagged rather than decided: the brother of Jared's vision of the Lord's finger; the secret combinations; and the
 // destruction of a whole people (kept brief and without gore).
 
@@ -20,7 +19,7 @@ window.BOOKS.push({
   chapters: 15,
   fan: ["the_veil_taken_away", "weak_things_made_strong", "ether_in_the_cavity_of_a_rock"],
   summary: {
-    zh: "以帖書是摩羅乃節錄的雅列人歷史，故事追溯到巴別塔時期。雅列的哥哥向主禱告，使語言不被混亂，建造舟船渡海；他帶十六顆石頭求主觸摸照亮船艙，看見主的手指，後來看見主。到了應許地，王國代代相傳，秘密結社與貪權使民族一再墮落。先知以帖在石洞中寫下記錄；最後柯林德茂與施斯決戰，全民滅亡。全書穿插摩羅乃關於信心與軟弱的反思。",
+    zh: "以帖書是摩羅乃節錄的雅列人歷史，故事追溯到巴別塔時期。雅列的哥哥向主禱告，使語言不被混亂，建造舟船渡海；他帶十六顆石頭求主觸摸照亮船艙，看見主的手指，後來看見主。到了應許地，王國代代相傳，秘密結社與貪權使民族一再墮落。先知以帖在石洞中寫下記錄；最後柯林德茂與希士決戰，全民滅亡。全書穿插摩羅乃關於信心與軟弱的反思。",
     en: "Ether is Moroni’s abridgment of the Jaredites, going back to the time of the tower of Babel. The brother of Jared prays that their language not be confounded; they build barges and cross the sea, he asks the Lord to touch sixteen stones to light them, sees the Lord’s finger and then the Lord himself. In the promised land kingdoms pass down; secret plots and hunger for power corrupt them again and again. The prophet Ether writes from a rock cavity, and in the end Coriantumr and Shiz destroy the people. Moroni’s reflections on faith and weakness run through it."
   },
   outline: [
@@ -30,9 +29,9 @@ window.BOOKS.push({
     { zh: "封印的話", en: "A sealed account" },
     { zh: "三位見證人", en: "The witnesses" },
     { zh: "渡海與建國", en: "Crossing and settling" },
-    { zh: "俄利哈到舒勒", en: "Orihah to Shule" },
+    { zh: "奧賴哈到休爾", en: "Orihah to Shule" },
     { zh: "雅列之女的密謀", en: "The daughter’s plot" },
-    { zh: "亞基士與饑荒", en: "Akish and famine" },
+    { zh: "艾基士與饑荒", en: "Akish and famine" },
     { zh: "歷代諸王", en: "The line of kings" },
     { zh: "先知被拒", en: "Prophets rejected" },
     { zh: "信心的教導", en: "On faith" },
@@ -207,14 +206,14 @@ window.CARDS.push(
   // ── 005 ──────────────────────────────────────────────────────────────────
   {
     id: "orihah_walks_humbly", book: "bom-ether", no: 5, kind: "person", type: "wisdom", rarity: 2,
-    zh: "首任王俄利哈", en: "King Orihah",
+    zh: "首任王奧賴哈", en: "King Orihah",
     tag: { zh: "記念主的大恩", en: "Remembering Great Things" },
     role: { zh: "謙卑的首任君王（6 章）", en: "The humble first king (ch. 6)" },
     ch: [6],
     passages: ["6:27-30"],
     moves: [
       { zh: "謙卑行路", en: "Walk Humbly", ref: "6:30",
-        dzh: "俄利哈（Orihah）在主面前謙卑而行，記念主為他父親所行的大事。",
+        dzh: "奧賴哈（Orihah）在主面前謙卑而行，記念主為他父親所行的大事。",
         den: "Orihah did walk humbly before the Lord" },
       { zh: "教導百姓", en: "Teach the People", ref: "6:30",
         dzh: "他也教導百姓，主為他們列祖所行的是何等大事。",
@@ -225,7 +224,7 @@ window.CARDS.push(
       { k: "identity", zh: "起初百姓勉強才立王", en: "Kingship came at the people’s demand" }
     ],
     lesson: {
-      zh: "百姓要王，雅列的哥哥擔心王權帶來俘擄。俄利哈靠著記念和謙卑治理。記得恩典的人較少自滿。",
+      zh: "百姓要王，雅列的哥哥擔心王權帶來俘擄。奧賴哈靠著記念和謙卑治理。記得恩典的人較少自滿。",
       en: "The people ask for a king though the brother of Jared fears kingship brings captivity. Orihah rules by remembering and humility. Those who remember grace boast less."
     },
     quote: { ref: "6:30",
@@ -246,29 +245,29 @@ window.CARDS.push(
   // ── 006 ──────────────────────────────────────────────────────────────────
   {
     id: "shule_hears_the_prophets", book: "bom-ether", no: 6, kind: "person", type: "power", rarity: 2,
-    zh: "舒勒王", en: "King Shule",
+    zh: "休爾王", en: "King Shule",
     tag: { zh: "為先知撐腰", en: "Protecting the Prophets" },
     role: { zh: "保護先知的王（7 章）", en: "A king who protects the prophets (ch. 7)" },
     ch: [7],
     passages: ["7:23-27"],
     moves: [
       { zh: "警告偶像", en: "Prophets Warn", ref: "7:23",
-        dzh: "舒勒在位時有先知被主差來，預言偶像崇拜帶來咒詛。",
+        dzh: "休爾在位時有先知被主差來，預言偶像崇拜帶來咒詛。",
         den: "prophesying that the wickedness and idolatry of the people was bringing a curse upon the land" },
       { zh: "保護先知", en: "Guard Them", ref: "7:24",
-        dzh: "百姓辱罵嘲笑先知，舒勒王就懲治那些人。",
+        dzh: "百姓辱罵嘲笑先知，休爾王就懲治那些人。",
         den: "king Shule did execute judgment against all those who did revile against the prophets." }
     ],
     traits: [
       { k: "strength", zh: "願意聽不中聽的話", en: "Gives unwelcome words a hearing" },
-      { k: "identity", zh: "曾為父親基布（Kib）奪回王位", en: "Once restored his father to the throne" }
+      { k: "identity", zh: "曾為父親基勃（Kib）奪回王位", en: "Once restored his father to the throne" }
     ],
     lesson: {
-      zh: "舒勒讓先知自由發言，百姓就悔改而興旺。領袖能保護講真話的人，是福氣。你的圈子容得下勸告嗎？",
+      zh: "休爾讓先知自由發言，百姓就悔改而興旺。領袖能保護講真話的人，是福氣。你的圈子容得下勸告嗎？",
       en: "Shule lets the prophets speak and the people repent and prosper. A leader who protects truth-tellers is a gift. Does your circle have room for correction?"
     },
     quote: { ref: "7:24",
-      zh: "舒勒王向辱罵先知的人施行審判",
+      zh: "休爾王向辱罵先知的人施行審判",
       en: "king Shule did execute judgment against all those who did revile against the prophets." },
     keyVerses: ["7:23", "7:24", "7:26"],
     intro: {
@@ -324,14 +323,14 @@ window.CARDS.push(
   // ── 008 ──────────────────────────────────────────────────────────────────
   {
     id: "akish_and_the_divided_house", book: "bom-ether", no: 8, kind: "person", type: "scheme", rarity: 2,
-    zh: "亞基士", en: "Akish",
+    zh: "艾基士", en: "Akish",
     tag: { zh: "貪權毀家", en: "Greed Ruins a House" },
     role: { zh: "密謀中的得利者（8–9 章）", en: "The man who takes the throne (chs. 8–9)" },
     ch: [8, 9],
     passages: ["9:1-12"],
     moves: [
       { zh: "推翻王國", en: "Overthrow", ref: "9:1",
-        dzh: "因亞基士（Akish）與同黨的秘密結社，俄梅珥的王國被推翻。",
+        dzh: "因艾基士（Akish）與同黨的秘密結社，俄梅珥的王國被推翻。",
         den: "because of the secret combinations of Akish and his friends, behold, they did overthrow the kingdom of Omer." },
       { zh: "腐化人心", en: "Hearts Corrupted", ref: "9:6",
         dzh: "這邪惡秘密的組織敗壞了全民的心。",
@@ -342,7 +341,7 @@ window.CARDS.push(
       { k: "weakness", zh: "兒子也用錢爭勢", en: "His sons buy followers too" }
     ],
     lesson: {
-      zh: "亞基士靠結黨得勢，最後自己的兒子又用錢拉人，內戰幾乎滅國。用暗手段得來的權力，很難傳得安穩。",
+      zh: "艾基士靠結黨得勢，最後自己的兒子又用錢拉人，內戰幾乎滅國。用暗手段得來的權力，很難傳得安穩。",
       en: "Akish climbs by conspiracy, and his own sons then buy supporters until civil war nearly ends the nation. Power got by stealth does not pass on in peace."
     },
     quote: { ref: "9:6",
@@ -363,17 +362,17 @@ window.CARDS.push(
   // ── 009 ──────────────────────────────────────────────────────────────────
   {
     id: "emer_the_righteous", book: "bom-ether", no: 9, kind: "person", type: "harvest", rarity: 2,
-    zh: "以麥王", en: "King Emer",
+    zh: "以茂王", en: "King Emer",
     tag: { zh: "公義的盛世", en: "A Blessed Reign" },
     role: { zh: "帶來富足的義王（9 章）", en: "A righteous king and a season of plenty (ch. 9)" },
     ch: [9],
     passages: ["9:14-25"],
     moves: [
       { zh: "秉公審判", en: "Judge in Righteousness", ref: "9:21",
-        dzh: "以麥終生秉公判斷，立兒子接續他。",
+        dzh: "以茂終生秉公判斷，立兒子接續他。",
         den: "Emer did execute judgment in righteousness all his days" },
       { zh: "家業大興", en: "Prospering", ref: "9:16",
-        dzh: "主除去地上的咒詛，以麥家非常興盛。",
+        dzh: "主除去地上的咒詛，以茂家非常興盛。",
         den: "the house of Emer did prosper exceedingly under the reign of Emer" }
     ],
     traits: [
@@ -381,11 +380,11 @@ window.CARDS.push(
       { k: "identity", zh: "在雅列人歷史中少見的太平", en: "A rare calm in Jaredite history" }
     ],
     lesson: {
-      zh: "亞基士之後，有一段太平：義王治理，地出產豐富。公義不只是私德，也影響整個社會。",
+      zh: "艾基士之後，有一段太平：義王治理，地出產豐富。公義不只是私德，也影響整個社會。",
       en: "After Akish comes a calm: a just king and a fruitful land. Righteousness is not only private; it shapes a whole society."
     },
     quote: { ref: "9:21",
-      zh: "以麥終生秉公行審判",
+      zh: "以茂終生秉公行審判",
       en: "Emer did execute judgment in righteousness all his days" },
     keyVerses: ["9:16", "9:20", "9:21", "9:22"],
     intro: {
@@ -441,14 +440,14 @@ window.CARDS.push(
   // ── 011 ──────────────────────────────────────────────────────────────────
   {
     id: "riplakish_the_heavy_taxer", book: "bom-ether", no: 11, kind: "person", type: "scheme", rarity: 2,
-    zh: "利普拉基士", en: "Riplakish",
+    zh: "利拉基士", en: "Riplakish",
     tag: { zh: "重稅建高樓", en: "Heavy Taxes" },
     role: { zh: "壓榨百姓的王（10 章）", en: "A king who burdens his people (ch. 10)" },
     ch: [10],
     passages: ["10:4-8"],
     moves: [
       { zh: "重擔壓肩", en: "Grievous Burdens", ref: "10:5",
-        dzh: "利普拉基士（Riplakish）把難擔的重擔放在百姓肩上。",
+        dzh: "利拉基士（Riplakish）把難擔的重擔放在百姓肩上。",
         den: "did lay that upon men’s shoulders which was grievous to be borne" },
       { zh: "用稅蓋屋", en: "Spacious Buildings", ref: "10:5",
         dzh: "他徵重稅，用稅款建造許多寬敞的房屋。",
@@ -482,12 +481,12 @@ window.CARDS.push(
     id: "prophets_rejected_in_coms_days", book: "bom-ether", no: 12, kind: "other", type: "faith", rarity: 3,
     zh: "被拒的先知", en: "Prophets Turned Away",
     tag: { zh: "不肯聽從", en: "Hearts Hardened" },
-    role: { zh: "科姆王時代及以後（11 章）", en: "In the days of Com and after (ch. 11)" },
+    role: { zh: "柯睦王時代及以後（11 章）", en: "In the days of Com and after (ch. 11)" },
     ch: [11],
     passages: ["11:1-23"],
     moves: [
       { zh: "警告滅亡", en: "Warning of Ruin", ref: "11:1",
-        dzh: "科姆（Com）時代有許多先知，警告若不悔改，大族必滅。",
+        dzh: "柯睦（Com）時代有許多先知，警告若不悔改，大族必滅。",
         den: "came also in the days of Com many prophets, and prophesied of the destruction of that great people except they should repent" },
       { zh: "先知哀痛退去", en: "Prophets Withdraw", ref: "11:13",
         dzh: "百姓硬心不聽，先知哀傷地退出民間。",
@@ -675,14 +674,14 @@ window.CARDS.push(
   // ── 017 ──────────────────────────────────────────────────────────────────
   {
     id: "coriantumr_and_shiz", book: "bom-ether", no: 17, kind: "person", type: "power", rarity: 3,
-    zh: "柯林德茂與施斯", en: "Coriantumr and Shiz",
+    zh: "柯林德茂與希士", en: "Coriantumr and Shiz",
     tag: { zh: "不肯回頭的決戰", en: "A War They Would Not End" },
     role: { zh: "末代的君王與仇敵（14–15 章）", en: "The last king and his foe (chs. 14–15)" },
     ch: [14, 15],
     passages: ["14:1-31", "15:1-32"],
     moves: [
       { zh: "復仇之誓", en: "Sworn Vengeance", ref: "14:24",
-        dzh: "施斯（Shiz）誓要為兄弟向柯林德茂復仇，追趕不停。",
+        dzh: "希士（Shiz）誓要為兄弟向柯林德茂復仇，追趕不停。",
         den: "Shiz did not cease to pursue Coriantumr; for he had sworn to avenge himself" },
       { zh: "悲傷太遲", en: "Grief Too Late", ref: "15:3",
         dzh: "他開始懊悔所作的惡，靈魂哀哭，不肯受安慰。",

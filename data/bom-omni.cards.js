@@ -2,7 +2,7 @@
 // Verse text comes from data/bom-omni.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
 // (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// (奧姆乃, 艾曼龍, 凱密希, 阿賓納頓, 亞瑪力依, 摩賽亞, 柴雷罕拉, 柯林德茂, 便雅憫 …).
+// (奧姆乃, 艾曼龍, 凱密希, 阿賓納頓, 亞瑪力, 摩賽亞, 柴雷罕拉, 柯林德茂, 便雅憫 …).
 // Flagged rather than decided: the identity and origin of the people of Zarahemla ("Mulekites", 1:15–17) and of the "large stone"
 // (1:20), and the book's description of Coriantumr as the last Jaredite (1:21).
 
@@ -20,14 +20,14 @@ window.BOOKS.push({
   chapters: 1,
   fan: ["amaleki_last_keeper", "mosiah_and_the_people_of_zarahemla", "come_unto_christ"],
   summary: {
-    zh: "奧姆乃書是小片的最後一卷，由五位紀錄者接力寫成：奧姆乃、艾曼龍、凱密希、阿賓納頓與亞瑪力依。前四位只寫了寥寥幾句：奧姆乃說自己「是個惡人」，卻曾以劍保衛人民（1:2）；艾曼龍記下尼腓人中較邪惡的人被毀滅（1:5）；阿賓納頓說，他沒有別的啟示或預言要記（1:11）。最後的亞瑪力依寫得最多：摩賽亞奉主的警告，帶領忠信的人離開尼腓地，在柴雷罕拉發現另一群人，他們來自耶路撒冷，但已失去語言與紀錄（1:12-19）；一塊刻字的大石，記下最後一位雅列人柯林德茂的事（1:20-22）；便雅憫王繼位，亞瑪力依把頁片交給他，並勸人「到基督這裡來」（1:23-26）。",
+    zh: "奧姆乃書是小片的最後一卷，由五位紀錄者接力寫成：奧姆乃、艾曼龍、凱密希、阿賓納頓與亞瑪力。前四位只寫了寥寥幾句：奧姆乃說自己「是個惡人」，卻曾以劍保衛人民（1:2）；艾曼龍記下尼腓人中較邪惡的人被毀滅（1:5）；阿賓納頓說，他沒有別的啟示或預言要記（1:11）。最後的亞瑪力寫得最多：摩賽亞奉主的警告，帶領忠信的人離開尼腓地，在柴雷罕拉發現另一群人，他們來自耶路撒冷，但已失去語言與紀錄（1:12-19）；一塊刻字的大石，記下最後一位雅列人柯林德茂的事（1:20-22）；便雅憫王繼位，亞瑪力把頁片交給他，並勸人「到基督這裡來」（1:23-26）。",
     en: "Omni is the last book of the small plates, written by five keepers in relay: Omni, Amaron, Chemish, Abinadom and Amaleki. The first four write only a few lines: Omni says he “of myself am a wicked man” though he fought with the sword for his people (1:2); Amaron notes the destruction of the more wicked Nephites (1:5); Abinadom says he has no other revelation or prophecy to record (1:11). The last, Amaleki, writes most: Mosiah, warned by the Lord, leads the faithful out of the land of Nephi and at Zarahemla finds another people who came from Jerusalem but had lost their language and records (1:12–19); a large engraved stone tells of Coriantumr, the last of the Jaredites (1:20–22); king Benjamin takes the throne, Amaleki hands him the plates and urges all to “come unto Christ” (1:23–26)."
   },
   outline: [
     { zh: "五位紀錄者；摩賽亞與柴雷罕拉人；柯林德茂；便雅憫；到基督這裡來", en: "Five keepers; Mosiah and the people of Zarahemla; Coriantumr; Benjamin; come unto Christ" }
   ],
   notes: {
-    zh: "小提示：奧姆乃書 30 節，卻跨越約三百年（從雅龍到便雅憫王），是這段歷史的一個「接力棒」。1:15-17 提到的柴雷罕拉人，後來在摩爾門經中被稱為「穆勒克人」（Mulekites，見希拉曼書 6:10）；他們的來歷，與這本書的歷史真實性一樣，是信徒與學者討論的重點。奧姆乃書中，亞瑪力依在結尾提到另一群回尼腓地的人（1:27-30），這些人的故事在摩賽亞書中延續。",
+    zh: "小提示：奧姆乃書 30 節，卻跨越約三百年（從雅龍到便雅憫王），是這段歷史的一個「接力棒」。1:15-17 提到的柴雷罕拉人，後來在摩爾門經中被稱為「繆萊克人」（Mulekites，見希拉曼書 6:10）；他們的來歷，與這本書的歷史真實性一樣，是信徒與學者討論的重點。奧姆乃書中，亞瑪力在結尾提到另一群回尼腓地的人（1:27-30），這些人的故事在摩賽亞書中延續。",
     en: "Good to know: Omni’s 30 verses span about three hundred years (from Jarom to king Benjamin), a relay baton for this stretch of history. The people of Zarahemla in 1:15–17 are later called Mulekites in the book (Helaman 6:10); their origin, like the book’s historicity, is a main point of discussion between believers and scholars. At the end Amaleki mentions another group who returned to the land of Nephi (1:27–30), whose story continues in Mosiah."
   }
 });
@@ -37,14 +37,14 @@ window.CARDS.push(
   // ── 001 ──────────────────────────────────────────────────────────────────
   {
     id: "amaleki_last_keeper", book: "bom-omni", no: 1, kind: "person", type: "wisdom", rarity: 6,
-    zh: "亞瑪力依", en: "Amaleki",
+    zh: "亞瑪力", en: "Amaleki",
     tag: { zh: "我把這些頁片交給便雅憫", en: "I Shall Deliver Up These Plates unto Him" },
     role: { zh: "小片的最後一位記錄者（1:12-30）", en: "The last keeper of the small plates (1:12–30)" },
     ch: [1],
     passages: ["1:12-30"],
     moves: [
       { zh: "活著看見摩賽亞去世", en: "I Have Lived to See His Death", ref: "1:23",
-        dzh: "我亞瑪力依生在摩賽亞的日子；我活著看見他去世，他的兒子便雅憫繼位為王。",
+        dzh: "我亞瑪力生在摩賽亞的日子；我活著看見他去世，他的兒子便雅憫繼位為王。",
         den: "I, Amaleki, was born in the days of Mosiah; and I have lived to see his death; and Benjamin, his son, reigneth in his stead." },
       { zh: "把頁片交給便雅憫王", en: "I Shall Deliver Up These Plates", ref: "1:25",
         dzh: "我年老了，沒有後裔，知道便雅憫王在主面前是公義的人，就要把這些頁片交給他。",
@@ -55,19 +55,19 @@ window.CARDS.push(
       { k: "weakness", zh: "他沒有後裔；他的哥哥跟著那一群人上去，從此失去音訊（1:30）", en: "He had no children; his brother went up with that company and was never heard of again (1:30)" }
     ],
     lesson: {
-      zh: "亞瑪力依是小片最後一位記錄者，也是奧姆乃書中寫得最多的一位。他說他生在摩賽亞的日子，活著看見他去世，並且記下摩賽亞怎樣被主警告，帶人離開尼腓地，在柴雷罕拉發現另一群人（1:12-19）。他老了，沒有兒女，知道便雅憫王是「在主面前公義的人」，就把頁片交給他，並勸人要信「祈禱與啟示，天使的服事」，「到神這裡來」（1:25）。他最後的話很簡單：「我快要躺進墳墓，這些頁片也滿了；我結束我的話」（1:30）。這是一個人把一份託付，交到更能照顧它的人手上。",
+      zh: "亞瑪力是小片最後一位記錄者，也是奧姆乃書中寫得最多的一位。他說他生在摩賽亞的日子，活著看見他去世，並且記下摩賽亞怎樣被主警告，帶人離開尼腓地，在柴雷罕拉發現另一群人（1:12-19）。他老了，沒有兒女，知道便雅憫王是「在主面前公義的人」，就把頁片交給他，並勸人要信「祈禱與啟示，天使的服事」，「到神這裡來」（1:25）。他最後的話很簡單：「我快要躺進墳墓，這些頁片也滿了；我結束我的話」（1:30）。這是一個人把一份託付，交到更能照顧它的人手上。",
       en: "Amaleki is the last keeper of the small plates and the one who writes most in Omni. He says he was born in the days of Mosiah, lived to see his death, and records how Mosiah was warned by the Lord, led people out of the land of Nephi and found another people at Zarahemla (1:12–19). Old and childless, knowing king Benjamin to be “a just man before the Lord,” he hands him the plates and exhorts all to believe in revelations and the ministering of angels and to “come unto God” (1:25). His last words are simple: “I am about to lie down in my grave; and these plates are full. And I make an end of my speaking” (1:30). He is a man who gives a trust into the hands of someone better able to care for it."
     },
     quote: { ref: "1:23",
-      zh: "我亞瑪力依生在摩賽亞的日子；我活著看見他去世，他的兒子便雅憫繼位為王",
+      zh: "我亞瑪力生在摩賽亞的日子；我活著看見他去世，他的兒子便雅憫繼位為王",
       en: "I, Amaleki, was born in the days of Mosiah; and I have lived to see his death; and Benjamin, his son, reigneth in his stead" },
     keyVerses: ["1:12", "1:23", "1:24", "1:25", "1:26", "1:30"],
     intro: {
-      zh: "「我亞瑪力依生在摩賽亞的日子；我活著看見他去世。」（1:23）亞瑪力依是阿賓納頓的兒子。小片在他之後交給便雅憫王，與其他頁片放在一起（摩爾門語 1:10）。",
+      zh: "「我亞瑪力生在摩賽亞的日子；我活著看見他去世。」（1:23）亞瑪力是阿賓納頓的兒子。小片在他之後交給便雅憫王，與其他頁片放在一起（摩爾門語 1:10）。",
       en: "“I, Amaleki, was born in the days of Mosiah; and I have lived to see his death” (1:23). Amaleki is Abinadom’s son. After him the small plates pass to king Benjamin and are put with the other plates (Words of Mormon 1:10)."
     },
     tip: {
-      zh: "亞瑪力依是阿賓納頓的兒子；小片在他之後交給便雅憫王，與其他頁片放在一起（摩爾門語 1:10）。",
+      zh: "亞瑪力是阿賓納頓的兒子；小片在他之後交給便雅憫王，與其他頁片放在一起（摩爾門語 1:10）。",
       en: "Amaleki is Abinadom’s son; after him the small plates pass to king Benjamin and are put with the other plates (Words of Mormon 1:10)."
     },
     related: ["mosiah_and_the_people_of_zarahemla", "come_unto_christ", "stone_and_coriantumr", "keepers_of_the_record"]
@@ -172,7 +172,7 @@ window.CARDS.push(
       { k: "weakness", zh: "柴雷罕拉人已失去語言與紀錄，「否認他們創造主的存在」（1:17）", en: "The people of Zarahemla had lost language and records and “denied the being of their Creator” (1:17)" }
     ],
     lesson: {
-      zh: "亞瑪力依記下摩賽亞的故事：他被主警告，要逃離尼腓地，「凡願聽從主聲音的人」跟著他，一路被許多的傳講與預言引導，進入「柴雷罕拉地」（1:12-13）。他們發現了一群人，「柴雷罕拉的人民」，也有大歡喜，因為摩賽亞帶來了銅頁片，上面記載猶太人的歷史（1:14）。原來這群人是在西底家被擄到巴比倫的時候離開耶路撒冷的（1:15），但他們的語言已經「敗壞」，沒有帶紀錄，「否認他們創造主的存在」（1:17）。摩賽亞教他們自己的語言，兩個民族合而為一，摩賽亞被立為王（1:18-19）。這是一個關於記憶與紀錄的故事：沒有紀錄的民族，失去了語言與信仰。",
+      zh: "亞瑪力記下摩賽亞的故事：他被主警告，要逃離尼腓地，「凡願聽從主聲音的人」跟著他，一路被許多的傳講與預言引導，進入「柴雷罕拉地」（1:12-13）。他們發現了一群人，「柴雷罕拉的人民」，也有大歡喜，因為摩賽亞帶來了銅頁片，上面記載猶太人的歷史（1:14）。原來這群人是在西底家被擄到巴比倫的時候離開耶路撒冷的（1:15），但他們的語言已經「敗壞」，沒有帶紀錄，「否認他們創造主的存在」（1:17）。摩賽亞教他們自己的語言，兩個民族合而為一，摩賽亞被立為王（1:18-19）。這是一個關於記憶與紀錄的故事：沒有紀錄的民族，失去了語言與信仰。",
       en: "Amaleki tells Mosiah’s story: warned by the Lord to flee the land of Nephi, he takes “as many as would hearken unto the voice of the Lord,” led by many preachings and prophesyings into “the land which is called the land of Zarahemla” (1:12–13). They discover a people, “the people of Zarahemla,” who rejoice because Mosiah brings the brass plates with the record of the Jews (1:14). This people had left Jerusalem when Zedekiah was carried captive to Babylon (1:15), but their language had become “corrupted,” they had brought no records and “denied the being of their Creator” (1:17). Mosiah has them taught his language, the two peoples unite and Mosiah is made king (1:18–19). It is a story about memory and records: a people without records loses language and faith."
     },
     quote: { ref: "1:14",
@@ -180,11 +180,11 @@ window.CARDS.push(
       en: "the Lord had sent the people of Mosiah with the plates of brass which contained the record of the Jews" },
     keyVerses: ["1:12", "1:13", "1:14", "1:15", "1:17", "1:18", "1:19"],
     intro: {
-      zh: "「主把摩賽亞的人民送來，帶著載有猶太人紀錄的銅頁片。」（1:14）柴雷罕拉人在摩爾門經後文被稱為「穆勒克人」（希拉曼書 6:10），書中說他們的祖先穆勒克是西底家的兒子（莫賽亞書 25:2；希拉曼書 8:21）。他們是誰、從哪裡來，歷史上的證據，信徒與學者看法不同。",
+      zh: "「主把摩賽亞的人民送來，帶著載有猶太人紀錄的銅頁片。」（1:14）柴雷罕拉人在摩爾門經後文被稱為「繆萊克人」（希拉曼書 6:10），書中說他們的祖先繆萊克是西底家的兒子（摩賽亞書 25:2；希拉曼書 8:21）。他們是誰、從哪裡來，歷史上的證據，信徒與學者看法不同。",
       en: "“The Lord had sent the people of Mosiah with the plates of brass which contained the record of the Jews” (1:14). The people of Zarahemla are later called Mulekites in the book (Helaman 6:10), whose ancestor Mulek is said to be a son of Zedekiah (Mosiah 25:2; Helaman 8:21). Who they were and where they came from, believers and scholars see differently."
     },
     tip: {
-      zh: "柴雷罕拉人在後文被稱為「穆勒克人」，書中說他們的祖先穆勒克是西底家的兒子；他們是誰、從哪裡來，信徒與學者看法不同。",
+      zh: "柴雷罕拉人在後文被稱為「繆萊克人」，書中說他們的祖先繆萊克是西底家的兒子；他們是誰、從哪裡來，信徒與學者看法不同。",
       en: "The people of Zarahemla are later called Mulekites, whose ancestor Mulek is said to be a son of Zedekiah; who they were and where they came from believers and scholars see differently."
     },
     related: ["amaleki_last_keeper", "stone_and_coriantumr", "keepers_of_the_record", "come_unto_christ"]
@@ -211,7 +211,7 @@ window.CARDS.push(
       { k: "weakness", zh: "石頭與柯林德茂的下落，書中沒有進一步說明（1:22）", en: "The book gives no further detail on the stone or Coriantumr’s fate (1:22)" }
     ],
     lesson: {
-      zh: "亞瑪力依記下另一個小故事：摩賽亞的日子，有人帶來一塊刻了字的大石，摩賽亞「藉著神的恩賜與能力」翻譯了上面的字（1:20）。石頭上記下了一個叫柯林德茂的人，和他被殺的人民；柴雷罕拉人發現了他，他與他們同住了九個月（1:21）。石頭還說，這人的祖先「從塔那裡出來，就是主變亂人民言語的時候」（1:22）。這就是摩爾門經後來以帖書的伏筆：雅列人的歷史，要在以帖書中展開。這塊石頭與柯林德茂，是兩個古老民族相遇的短短一幕。",
+      zh: "亞瑪力記下另一個小故事：摩賽亞的日子，有人帶來一塊刻了字的大石，摩賽亞「藉著神的恩賜與能力」翻譯了上面的字（1:20）。石頭上記下了一個叫柯林德茂的人，和他被殺的人民；柴雷罕拉人發現了他，他與他們同住了九個月（1:21）。石頭還說，這人的祖先「從塔那裡出來，就是主變亂人民言語的時候」（1:22）。這就是摩爾門經後來以帖書的伏筆：雅列人的歷史，要在以帖書中展開。這塊石頭與柯林德茂，是兩個古老民族相遇的短短一幕。",
       en: "Amaleki records another small story: in Mosiah’s days a large engraved stone is brought to him, and he interprets it “by the gift and power of God” (1:20). The stone tells of a man named Coriantumr and the slaying of his people; the people of Zarahemla discovered him and he dwelt with them nine moons (1:21). It also says his first parents “came out from the tower, at the time the Lord confounded the language of the people” (1:22). This is the seed of the later Book of Ether, which unfolds the Jaredites’ history. The stone and Coriantumr are a brief scene of two ancient peoples meeting."
     },
     quote: { ref: "1:21",
@@ -234,7 +234,7 @@ window.CARDS.push(
     id: "come_unto_christ", book: "bom-omni", no: 6, kind: "other", type: "love", rarity: 5,
     zh: "到基督這裡來", en: "Come unto Christ",
     tag: { zh: "把你們整個靈魂獻給祂", en: "Offer Your Whole Souls as an Offering unto Him" },
-    role: { zh: "亞瑪力依的邀請（1:25-26）", en: "Amaleki’s invitation (1:25–26)" },
+    role: { zh: "亞瑪力的邀請（1:25-26）", en: "Amaleki’s invitation (1:25–26)" },
     ch: [1],
     passages: ["1:25-26"],
     moves: [
@@ -250,7 +250,7 @@ window.CARDS.push(
       { k: "weakness", zh: "「忍耐到底」說明這不是一次性的決定（1:26）", en: "“Endure to the end” shows this is not a one-time decision (1:26)" }
     ],
     lesson: {
-      zh: "亞瑪力依在結尾向讀者說：「我親愛的弟兄們，我願你們到基督這裡來，就是以色列的聖者，領受祂的救恩，和祂救贖的能力。是的，到祂這裡來，把你們整個靈魂當作獻祭獻給祂，繼續禁食禱告，忍耐到底；主活著，你們必得救」（1:26）。這是一段小小的邀請，出現在一份主要是歷史與家譜的紀錄的結尾。它是雅各、以挪士、雅龍等小片作者一貫的重心：把人帶到基督面前。這個邀請也是摩爾門經最後一章（摩羅乃書 10:32）的呼應。",
+      zh: "亞瑪力在結尾向讀者說：「我親愛的弟兄們，我願你們到基督這裡來，就是以色列的聖者，領受祂的救恩，和祂救贖的能力。是的，到祂這裡來，把你們整個靈魂當作獻祭獻給祂，繼續禁食禱告，忍耐到底；主活著，你們必得救」（1:26）。這是一段小小的邀請，出現在一份主要是歷史與家譜的紀錄的結尾。它是雅各、以挪士、雅龍等小片作者一貫的重心：把人帶到基督面前。這個邀請也是摩爾門經最後一章（摩羅乃書 10:32）的呼應。",
       en: "At the end Amaleki says to the reader: “my beloved brethren, I would that ye should come unto Christ, who is the Holy One of Israel, and partake of his salvation, and the power of his redemption. Yea, come unto him, and offer your whole souls as an offering unto him, and continue in fasting and praying, and endure to the end; and as the Lord liveth ye will be saved” (1:26). It is a small invitation at the end of a record that is mostly history and genealogy, and the constant concern of the small-plates authors (Jacob, Enos, Jarom and others): to bring people to Christ. The invitation also echoes the final chapter of the book (Moroni 10:32)."
     },
     quote: { ref: "1:26",

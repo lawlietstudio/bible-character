@@ -26,7 +26,7 @@ window.BOOKS.push({
     { zh: "雅龍的簡短紀錄：家譜、啟示、律法與戰爭、先知的努力", en: "Jarom’s brief record: genealogy, revelations, the law and the wars, the prophets’ labor" }
   ],
   notes: {
-    zh: "小提示：雅龍書是全書最短的幾卷之一，只有一章 15 節，很少被單獨講述；它提供的是尼腓人歷史從「雅各與以挪士的時代」過渡到「奧姆乃與亞瑪力依」的橋樑，說明從離開耶路撒冷以來已經過了兩百三十八年（1:13）。書中對拉曼人的描述（1:6）是尼腓人一方的敘述，帶有偏見的色彩。",
+    zh: "小提示：雅龍書是全書最短的幾卷之一，只有一章 15 節，很少被單獨講述；它提供的是尼腓人歷史從「雅各與以挪士的時代」過渡到「奧姆乃與亞瑪力」的橋樑，說明從離開耶路撒冷以來已經過了兩百三十八年（1:13）。書中對拉曼人的描述（1:6）是尼腓人一方的敘述，帶有偏見的色彩。",
     en: "Good to know: Jarom is one of the shortest books, one chapter of 15 verses, and rarely told on its own; it bridges the Nephite history from the time of Jacob and Enos to the time of Omni and Amaleki, noting that two hundred and thirty-eight years have passed since leaving Jerusalem (1:13). The description of the Lamanites (1:6) is from the Nephite side and carries prejudice."
   }
 });

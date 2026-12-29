@@ -30,8 +30,8 @@ window.BOOKS.push({
     { zh: "尼腓人與愛姆立沙人的戰爭", en: "The war with the Amlicites" },
     { zh: "教會的興盛與驕傲；阿爾瑪辭去審判官", en: "The church’s pride; Alma gives up the judgment seat" },
     { zh: "阿爾瑪的勸勉：你們心裡有大大的改變嗎", en: "Alma’s sermon: have you experienced a mighty change of heart" },
-    { zh: "阿爾瑪往吉特昂", en: "Alma goes to Gideon" },
-    { zh: "阿爾瑪在吉特昂的教導", en: "Alma’s teaching at Gideon" },
+    { zh: "阿爾瑪往基甸", en: "Alma goes to Gideon" },
+    { zh: "阿爾瑪在基甸的教導", en: "Alma’s teaching at Gideon" },
     { zh: "阿爾瑪在艾蒙乃哈被拒；遇見艾繆萊克", en: "Alma rejected at Ammonihah; meets Amulek" },
     { zh: "阿爾瑪對艾蒙乃哈人的警告", en: "Alma’s warning to Ammonihah" },
     { zh: "艾繆萊克的見證", en: "Amulek’s testimony" },
@@ -49,7 +49,7 @@ window.BOOKS.push({
     { zh: "亞倫與拉摩那的父親", en: "Aaron and Lamoni’s father" },
     { zh: "宗教自由；安太尼腓李海人", en: "Religious freedom; the Anti-Nephi-Lehies" },
     { zh: "拉曼人的攻擊；埋藏武器", en: "The Lamanite attack; weapons buried" },
-    { zh: "亞馬力人與預言的應驗", en: "The Amulonites and fulfilled prophecies" },
+    { zh: "艾繆倫人與預言的應驗", en: "The Amulonites and fulfilled prophecies" },
     { zh: "艾蒙在主裡誇耀", en: "Ammon boasts in the Lord" },
     { zh: "安太尼腓李海人遷往柴雷罕拉", en: "The Anti-Nephi-Lehies go to Zarahemla" },
     { zh: "大戰與哀痛", en: "The great battle and mourning" },
@@ -68,7 +68,7 @@ window.BOOKS.push({
     { zh: "回復", en: "Restoration" },
     { zh: "憐憫的計畫", en: "The plan of mercy" },
     { zh: "摩羅乃與拉曼人的戰爭", en: "Moroni and the Lamanite war" },
-    { zh: "摩羅乃與撒拉罕拿", en: "Moroni and Zerahemnah" },
+    { zh: "摩羅乃與柴雷罕納", en: "Moroni and Zerahemnah" },
     { zh: "阿爾瑪對希拉曼的預言；阿爾瑪離去", en: "Alma’s prophecy to Helaman; Alma departs" },
     { zh: "亞瑪利凱與自由旗幟", en: "Amalickiah and the title of liberty" },
     { zh: "亞瑪利凱的陰謀", en: "Amalickiah’s scheming" },
@@ -78,7 +78,7 @@ window.BOOKS.push({
     { zh: "王黨的叛亂", en: "The king-men’s rebellion" },
     { zh: "亞瑪利凱之死", en: "Amalickiah’s death" },
     { zh: "艾蒙人的兒子們", en: "The sons of the people of Ammon" },
-    { zh: "摩羅乃與亞莫隆的書信", en: "Moroni and Ammoron’s letters" },
+    { zh: "摩羅乃與艾摩龍的書信", en: "Moroni and Ammoron’s letters" },
     { zh: "摩羅乃解救戰俘", en: "Moroni frees the prisoners" },
     { zh: "希拉曼的書信：兩千青年", en: "Helaman’s epistle: the two thousand" },
     { zh: "希拉曼敘述戰況", en: "Helaman recounts the war" },
@@ -87,7 +87,7 @@ window.BOOKS.push({
     { zh: "摩羅乃寫給派賀藍", en: "Moroni’s letter to Pahoran" },
     { zh: "派賀藍的回信", en: "Pahoran’s reply" },
     { zh: "平定叛亂；和平", en: "The rebellion put down; peace" },
-    { zh: "希波倫與希拉曼；人民遷徙", en: "Shiblon and Helaman; migrations" }
+    { zh: "希伯隆與希拉曼；人民遷徙", en: "Shiblon and Helaman; migrations" }
   ],
   notes: {
     zh: "小提示：阿爾瑪書很長，可以分成幾個「單元」來讀：1–16 章（教會內外的衝突與傳道），17–29 章（摩賽亞諸子在拉曼人中），30–35 章（柯力何與卓倫人），36–42 章（對三個兒子的教導），43–62 章（戰爭），63 章（結語）。書中有許多著名的段落：5 章（大大的改變）、32 章（信心像種子）、36 章（阿爾瑪的悔改），也有難讀的：戰爭的描寫、柯力何的下場（30:59）、卓倫人的選民教義（31:16-17）。本站只如實介紹，並在難讀處加上說明。",
@@ -505,8 +505,8 @@ window.CARDS.push(
       { k: "weakness", zh: "代價極高：攻擊者殺死了許多放下武器的人，也有人因此悔改（24:21-25）", en: "The cost is high: many who laid down weapons are killed, though attackers are also moved to repent (24:21–25)" }
     ],
     lesson: {
-      zh: "艾蒙與同伴們的傳道成功，許多拉曼人歸信，改稱「安太尼腓李海人」，並放棄暴力（23:5-7）。當其他拉曼人與亞馬力人來攻擊他們，他們的王與人民的反應，是書中最特別的一幕：他們「把所有用來流人血的武器」埋在地裡（24:17），並對神立誓，永遠不再使用。他們說：「我們的劍被磨得光亮，讓我們把它們藏起來，使它們保持光亮，作為我們從未使用過它們的見證」（24:15-16）。攻擊者殺了一千多個伏地不反抗的人，其中有許多人，看見這一幕，就放下武器，加入了他們（24:21-25）。這個故事與後面摩羅乃隊長的戰爭並存於同一本書，兩者代表了書中對暴力的兩種回應；書中沒有說哪一個是唯一的對。",
-      en: "Ammon’s mission succeeds; many Lamanites believe, taking the name “Anti-Nephi-Lehies” and giving up violence (23:5–7). When other Lamanites and Amulonites come to attack them, their king and people respond with one of the book’s most unusual scenes: they bury “all the weapons which they used for the shedding of man’s blood” (24:17) and covenant never to use them. They say, “let us hide them away that they may be kept bright, as a testimony to our God at the last day … that we have never used them” (24:15–16). The attackers kill over a thousand who lay prostrate and do not resist, and many of the attackers, seeing it, lay down their weapons and join them (24:21–25). This story sits in the same book as Captain Moroni’s wars, and the two represent two responses to violence; the book does not say which is the only right one."
+      zh: "艾蒙與同伴們的傳道成功，許多拉曼人歸信，改稱「安太尼腓李海人」，並放棄暴力（23:5-7）。當其他拉曼人與亞瑪力人、艾繆倫人來攻擊他們，他們的王與人民的反應，是書中最特別的一幕：他們「把所有用來流人血的武器」埋在地裡（24:17），並對神立誓，永遠不再使用。他們說：「我們的劍被磨得光亮，讓我們把它們藏起來，使它們保持光亮，作為我們從未使用過它們的見證」（24:15-16）。攻擊者殺了一千多個伏地不反抗的人，其中有許多人，看見這一幕，就放下武器，加入了他們（24:21-25）。這個故事與後面摩羅乃隊長的戰爭並存於同一本書，兩者代表了書中對暴力的兩種回應；書中沒有說哪一個是唯一的對。",
+      en: "Ammon’s mission succeeds; many Lamanites believe, taking the name “Anti-Nephi-Lehies” and giving up violence (23:5–7). When other Lamanites, Amalekites and Amulonites come to attack them, their king and people respond with one of the book’s most unusual scenes: they bury “all the weapons which they used for the shedding of man’s blood” (24:17) and covenant never to use them. They say, “let us hide them away that they may be kept bright, as a testimony to our God at the last day … that we have never used them” (24:15–16). The attackers kill over a thousand who lay prostrate and do not resist, and many of the attackers, seeing it, lay down their weapons and join them (24:21–25). This story sits in the same book as Captain Moroni’s wars, and the two represent two responses to violence; the book does not say which is the only right one."
     },
     quote: { ref: "24:16",
       zh: "我們把劍埋在地裡，使它們保持光亮，作為我們從未使用過的見證",
@@ -562,7 +562,7 @@ window.CARDS.push(
   // ── 013 ──────────────────────────────────────────────────────────────────
   {
     id: "zoramites_and_rameumptom", book: "bom-alma", no: 13, kind: "other", type: "scheme", rarity: 3,
-    zh: "卓倫人與「聖壇」", en: "The Zoramites and the Rameumptom",
+    zh: "卓倫人與「聖臺」", en: "The Zoramites and the Rameumptom",
     tag: { zh: "聖哉，聖神，我們相信祢就是神", en: "Holy, Holy God; We Believe That Thou Art God" },
     role: { zh: "高臺上的禱告（31 章）", en: "Prayer from a high stand (ch. 31)" },
     ch: [31],
@@ -576,11 +576,11 @@ window.CARDS.push(
         den: "we believe that thou hast separated us from our brethren; and we do not believe in the tradition of our brethren" }
     ],
     traits: [
-      { k: "strength", zh: "他們有統一的儀式，每個人在聖壇上重複同樣的禱告（31:21-23）", en: "They have a unified rite, each repeating the same prayer on the stand (31:21–23)" },
+      { k: "strength", zh: "他們有統一的儀式，每個人在聖臺上重複同樣的禱告（31:21-23）", en: "They have a unified rite, each repeating the same prayer on the stand (31:21–23)" },
       { k: "weakness", zh: "禱告成為表演，並以窮人為外人（31:17-18、23）", en: "The prayer becomes performance and treats the poor as outsiders (31:17–18, 23)" }
     ],
     lesson: {
-      zh: "阿爾瑪帶著傳教士到卓倫人中，發現這些離開尼腓人的人，建了一座高臺，叫作「聖壇」（Rameumptom）。每個人輪流站上去，說同一個禱告：「聖哉，聖神，我們相信祢就是神……我們相信祢使我們與弟兄分別……祢揀選了我們，我們得救，而周圍的人被揀選，要被祢的忿怒丟進地獄」（31:15-17）。然後，他們各自回家，直到下次再來，「從不再提到他們的神」（31:23）。阿爾瑪看見這一切，心裡憂愁，向神禱告（31:24-35）。這一幕，描繪了一種儀式如何失去內容，禱告如何變成自我誇耀。與路加福音 18:9-14 法利賽人與稅吏的故事，頗為相近。",
+      zh: "阿爾瑪帶著傳教士到卓倫人中，發現這些離開尼腓人的人，建了一座高臺，叫作「雷米遏敦」（意思是聖臺）。每個人輪流站上去，說同一個禱告：「聖哉，聖神，我們相信祢就是神……我們相信祢使我們與弟兄分別……祢揀選了我們，我們得救，而周圍的人被揀選，要被祢的忿怒丟進地獄」（31:15-17）。然後，他們各自回家，直到下次再來，「從不再提到他們的神」（31:23）。阿爾瑪看見這一切，心裡憂愁，向神禱告（31:24-35）。這一幕，描繪了一種儀式如何失去內容，禱告如何變成自我誇耀。與路加福音 18:9-14 法利賽人與稅吏的故事，頗為相近。",
       en: "Alma takes missionaries among the Zoramites and finds these people who had left the Nephites have built a high platform called the Rameumptom. Each in turn steps up and says the same prayer: “Holy, holy God; we believe that thou art God … we believe that thou hast separated us from our brethren … thou hast elected us that we shall be saved, whilst all around us are elected to be cast by thy wrath down to hell” (31:15–17). Then they go home “never speaking of their God again” until they gather again (31:23). Alma sees it, is grieved, and prays to God (31:24–35). The scene pictures how ritual can lose its content and prayer turn to self-congratulation. It is close to the story of the Pharisee and the tax collector in Luke 18:9–14."
     },
     quote: { ref: "31:15",
@@ -686,7 +686,7 @@ window.CARDS.push(
     passages: ["39:1-19", "40:1-26", "41:1-15", "42:1-31"],
     moves: [
       { zh: "你離開了傳道工作", en: "Thou Didst Forsake the Ministry", ref: "39:3",
-        dzh: "你做了使我痛心的事：你離開了傳道的工作，往拉曼人邊界的西倫地去，追隨妓女以撒伯。",
+        dzh: "你做了使我痛心的事：你離開了傳道的工作，往拉曼人邊界的沙龍地去，追隨妓女伊賽貝兒。",
         den: "thou didst forsake the ministry, and did go over into the land of Siron, among the borders of the Lamanites, after the harlot Isabel" },
       { zh: "只讓你的罪困擾你", en: "Let Your Sins Trouble You", ref: "42:29",
         dzh: "我的兒子，我願你不再為這些事困擾；只讓你的罪困擾你，使你因悔改而謙卑。",
@@ -697,7 +697,7 @@ window.CARDS.push(
       { k: "weakness", zh: "他放下傳道的使命，與妓女同行，使卓倫人拒絕了神的話（39:3-4）", en: "He left his mission and went after a harlot, causing the Zoramites to reject God’s word (39:3–4)" }
     ],
     lesson: {
-      zh: "柯林安頓是阿爾瑪的小兒子，在卓倫人中傳道時，他離開了崗位，與妓女以撒伯在一起，使卓倫人藉口輕看神的話（39:3-4）。阿爾瑪對他說話毫不留情：這是一個「可憎的」事，僅次於殺人與否認聖靈（39:5）；但接著，阿爾瑪沒有把他一筆勾消，而是用三章，回答他心裡的疑問：復活是甚麼（40 章）？「回復」是不是說惡人最後也會快樂？「不要以為，因為說到回復，你就會從罪被回復到快樂。我告訴你們，邪惡從來不是快樂」（41:10）。第 42 章解釋「憐憫的計畫」：因為有贖罪，公義與憐憫能夠同時成立（42:15）。最後他說：「我的兒子，願你不再為這些事困擾；只讓你的罪困擾你，使你因悔改而謙卑」（42:29）。",
+      zh: "柯林安頓是阿爾瑪的小兒子，在卓倫人中傳道時，他離開了崗位，與妓女伊賽貝兒在一起，使卓倫人藉口輕看神的話（39:3-4）。阿爾瑪對他說話毫不留情：這是一個「可憎的」事，僅次於殺人與否認聖靈（39:5）；但接著，阿爾瑪沒有把他一筆勾消，而是用三章，回答他心裡的疑問：復活是甚麼（40 章）？「回復」是不是說惡人最後也會快樂？「不要以為，因為說到回復，你就會從罪被回復到快樂。我告訴你們，邪惡從來不是快樂」（41:10）。第 42 章解釋「憐憫的計畫」：因為有贖罪，公義與憐憫能夠同時成立（42:15）。最後他說：「我的兒子，願你不再為這些事困擾；只讓你的罪困擾你，使你因悔改而謙卑」（42:29）。",
       en: "Corianton is Alma’s youngest son who, while preaching among the Zoramites, left his post and went with a harlot, Isabel, giving the Zoramites an excuse to despise God’s word (39:3–4). Alma speaks to him without sparing: it is an “abomination,” next to murder and denying the Holy Ghost (39:5); but then he does not write his son off, spending three chapters answering his questions: what is the resurrection (ch. 40)? Does “restoration” mean the wicked will be happy at last? “Do not suppose, because it has been spoken concerning restoration, that ye shall be restored from sin to happiness. Behold, I say unto you, wickedness never was happiness” (41:10). Ch. 42 explains “the plan of mercy”: because of the atonement, justice and mercy can both be satisfied (42:15). He ends: “let these things trouble you no more, and only let your sins trouble you, with that trouble which shall bring you down unto repentance” (42:29)."
     },
     quote: { ref: "41:10",

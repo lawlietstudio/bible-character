@@ -1,8 +1,7 @@
 // 摩爾門經人物卡 · 尼腓三書 (3 Nephi) — book info + cards.
 // Verse text comes from data/bom-3nephi.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
-// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// where the site knows it; less familiar names are rendered by sound with the English in parentheses.
+// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's official Chinese usage.
 // Flagged rather than decided: the Bountiful appearance of Christ; the parallels with Matthew 5–7, Isaiah and Malachi, which
 // the book quotes; and the three disciples who tarry.
 
@@ -20,7 +19,7 @@ window.BOOKS.push({
   chapters: 30,
   fan: ["jesus_at_bountiful", "little_ones_at_bountiful", "sermon_at_bountiful"],
   summary: {
-    zh: "尼腓三書記載約主前 1 年至主後 35 年。撒母耳預言的兆頭應驗，一夜無黑；尼腓人抵抗甘大安敦匪徒；政府瓦解後大地震與三日黑暗降臨。書中敘述復活的耶穌基督在豐足地向人民顯現，讓他們摸他手足的傷痕，宣講近似登山寶訓的道理，醫治病人、祝福小孩、設立聖餐、揀選十二人，並引用以賽亞和瑪拉基。最後提到三位門徒的特別祈求與對外邦人的警告。這是摩爾門經的高峰部分。",
+    zh: "尼腓三書記載約主前 1 年至主後 35 年。撒母耳預言的兆頭應驗，一夜無黑；尼腓人抵抗甘大安敦匪徒；政府瓦解後大地震與三日黑暗降臨。書中敘述復活的耶穌基督在滿地富向人民顯現，讓他們摸他手足的傷痕，宣講近似登山寶訓的道理，醫治病人、祝福小孩、設立聖餐、揀選十二人，並引用以賽亞和瑪拉基。最後提到三位門徒的特別祈求與對外邦人的警告。這是摩爾門經的高峰部分。",
     en: "3 Nephi covers about 1 BC to AD 35. The signs foretold by Samuel come; the Nephites withstand Gadianton’s robbers; the government collapses and great destruction and three days of darkness follow. The book tells of the risen Jesus Christ appearing at Bountiful: the people touch the marks in his hands and feet, he teaches a sermon like the one on the mount, heals the sick, blesses children, gives the sacrament, chooses twelve, and quotes Isaiah and Malachi. It ends with three disciples and a warning to the Gentiles. It is the high point of the Book of Mormon."
   },
   outline: [
@@ -34,7 +33,7 @@ window.BOOKS.push({
     { zh: "大毀滅與三日黑暗", en: "Destruction and darkness" },
     { zh: "黑暗中的聲音", en: "The voice in the darkness" },
     { zh: "光明復現", en: "Light returns" },
-    { zh: "耶穌在豐足地顯現", en: "Jesus appears at Bountiful" },
+    { zh: "耶穌在滿地富顯現", en: "Jesus appears at Bountiful" },
     { zh: "山上寶訓般的教導", en: "The sermon begins" },
     { zh: "禱告與財寶", en: "Prayer and treasure" },
     { zh: "祈求、尋找、叩門", en: "Ask, seek, knock" },
@@ -105,14 +104,14 @@ window.CARDS.push(
   // ── 002 ──────────────────────────────────────────────────────────────────
   {
     id: "lachoneus_the_governor", book: "bom-3nephi", no: 2, kind: "person", type: "wisdom", rarity: 3,
-    zh: "總督拉科尼厄斯", en: "Lachoneus the Governor",
+    zh: "總督拉康以阿斯", en: "Lachoneus the Governor",
     tag: { zh: "不怕勒索的義人", en: "Not Frightened by Threats" },
     role: { zh: "面對匪首來信的總督（3 章）", en: "The governor who answered the robbers (ch. 3)" },
     ch: [3],
     passages: ["3:1-26"],
     moves: [
       { zh: "不受恐嚇", en: "Unafraid", ref: "3:12",
-        dzh: "總督拉科尼厄斯是公義人，不被強盜的要求和威脅嚇倒。",
+        dzh: "總督拉康以阿斯是公義人，不被強盜的要求和威脅嚇倒。",
         den: "this Lachoneus, the governor, was a just man, and could not be frightened by the demands and the threatenings of a robber" },
       { zh: "團結防守", en: "One Body", ref: "3:14",
         dzh: "他命人建造防禦工事，派軍隊日夜守衛百姓。",
@@ -123,7 +122,7 @@ window.CARDS.push(
       { k: "strength", zh: "叫民先向主求力量", en: "Has the people pray for strength" }
     ],
     lesson: {
-      zh: "匪首來信先吹捧，再威脅。拉科尼厄斯不回應勒索，而是呼召百姓聚集、悔改、預備。面對恐嚇，先安定心、再聯合行動。吹捧與威脅常常是同一套手法。",
+      zh: "匪首來信先吹捧，再威脅。拉康以阿斯不回應勒索，而是呼召百姓聚集、悔改、預備。面對恐嚇，先安定心、再聯合行動。吹捧與威脅常常是同一套手法。",
       en: "The robber chief’s letter flatters first and threatens next. Lachoneus does not answer the demand; he gathers the people, calls them to pray and prepare. Faced with menace, steady the heart and act together. Flattery and threat are often one trick."
     },
     quote: { ref: "3:12",
@@ -144,7 +143,7 @@ window.CARDS.push(
   // ── 003 ──────────────────────────────────────────────────────────────────
   {
     id: "gidgiddoni_the_commander", book: "bom-3nephi", no: 3, kind: "person", type: "power", rarity: 3,
-    zh: "將軍基吉多尼", en: "Gidgiddoni the Commander",
+    zh: "將軍吉吉度乃", en: "Gidgiddoni the Commander",
     tag: { zh: "守不攻", en: "Wait, Do Not Attack" },
     role: { zh: "尼腓軍的大統帥（3–4 章）", en: "Chief captain of the Nephite armies (chs. 3–4)" },
     ch: [3, 4],
@@ -162,7 +161,7 @@ window.CARDS.push(
       { k: "identity", zh: "兼有先知的恩賜", en: "Also has the spirit of prophecy" }
     ],
     lesson: {
-      zh: "基吉多尼拒絕冒進，把全民和牲畜聚到一處，使匪徒因缺糧自敗。智慧的領袖知道何時不出手。信心和預備可以並行。",
+      zh: "吉吉度乃拒絕冒進，把全民和牲畜聚到一處，使匪徒因缺糧自敗。智慧的領袖知道何時不出手。信心和預備可以並行。",
       en: "Gidgiddoni refuses to march out; he gathers people and herds so the robbers starve for lack of plunder. A wise leader knows when not to strike. Faith and preparation go together."
     },
     quote: { ref: "3:21",
@@ -378,7 +377,7 @@ window.CARDS.push(
   // ── 009 ──────────────────────────────────────────────────────────────────
   {
     id: "jesus_at_bountiful", book: "bom-3nephi", no: 9, kind: "heavenly", type: "love", rarity: 6,
-    zh: "豐足地顯現的基督", en: "Christ at Bountiful",
+    zh: "滿地富顯現的基督", en: "Christ at Bountiful",
     tag: { zh: "摸他的傷痕", en: "Touch the Marks" },
     role: { zh: "復活後向新大陸百姓顯現（11 章）", en: "The risen Lord appears to the people (ch. 11)" },
     ch: [11],
@@ -456,7 +455,7 @@ window.CARDS.push(
   // ── 011 ──────────────────────────────────────────────────────────────────
   {
     id: "sermon_at_bountiful", book: "bom-3nephi", no: 11, kind: "other", type: "wisdom", rarity: 5,
-    zh: "豐足地的寶訓", en: "The Sermon at Bountiful",
+    zh: "滿地富的寶訓", en: "The Sermon at Bountiful",
     tag: { zh: "你們是光", en: "Be the Light" },
     role: { zh: "類似登山寶訓的教導（12–14 章）", en: "A sermon like the one on the mount (chs. 12–14)" },
     ch: [12, 13, 14],

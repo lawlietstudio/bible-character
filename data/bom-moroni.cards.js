@@ -1,8 +1,7 @@
 // 摩爾門經人物卡 · 摩羅乃書 (Moroni) — book info + cards.
 // Verse text comes from data/bom-moroni.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
-// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// where the site knows it; less familiar names are rendered by sound with the English in parentheses.
+// (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's official Chinese usage.
 // Flagged rather than decided: the teaching that little children need no baptism (ch. 8); the invitation to ask God whether
 // these things are true (10:3-5); and the book's harsh account of its last days (ch. 9, kept brief and without gore).
 

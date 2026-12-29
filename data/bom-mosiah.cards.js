@@ -551,7 +551,7 @@ window.CARDS.push(
       { k: "weakness", zh: "他們曾經是教會的迫害者（27:10）", en: "They had been the church’s persecutors (27:10)" }
     ],
     lesson: {
-      zh: "摩賽亞的四個兒子（艾蒙、亞倫、歐姆納、希姆尼）在悔改之後，有了一個奇特的渴望：去向拉曼人傳福音。他們過去是迫害者，如今「不忍心有任何一個人的靈魂滅亡；是的，連『有人要承受無盡的痛苦』的想法，都使他們戰慄發抖」（28:3）。他們請求父親放他們走，並放棄了王位的繼承（28:10）。主對摩賽亞說，要讓他們去，並應許保護他們（28:6-7）。他們帶著極大的決心前往拉曼人的地，這一趟傳道的故事，成為阿爾瑪書的重要部分。同一章，摩賽亞用「翻譯器」翻譯了二十四片，就是以帖書（28:11-17）。這章為摩賽亞書的結尾，也預備了阿爾瑪書。",
+      zh: "摩賽亞的四個兒子（艾蒙、亞倫、奧姆納、海姆乃）在悔改之後，有了一個奇特的渴望：去向拉曼人傳福音。他們過去是迫害者，如今「不忍心有任何一個人的靈魂滅亡；是的，連『有人要承受無盡的痛苦』的想法，都使他們戰慄發抖」（28:3）。他們請求父親放他們走，並放棄了王位的繼承（28:10）。主對摩賽亞說，要讓他們去，並應許保護他們（28:6-7）。他們帶著極大的決心前往拉曼人的地，這一趟傳道的故事，成為阿爾瑪書的重要部分。同一章，摩賽亞用「翻譯器」翻譯了二十四片，就是以帖書（28:11-17）。這章為摩賽亞書的結尾，也預備了阿爾瑪書。",
       en: "After repenting, the four sons of Mosiah (Ammon, Aaron, Omner and Himni) have a surprising desire: to preach to the Lamanites. They had been persecutors, and now “they could not bear that any human soul should perish; yea, even the very thoughts that any soul should endure endless torment did cause them to quake and tremble” (28:3). They ask their father to let them go, and give up the succession to the throne (28:10). The Lord tells Mosiah to let them go and promises to protect them (28:6–7). They go with great resolve to the land of the Lamanites, and the story of this mission becomes a large part of Alma. In the same chapter Mosiah translates the twenty-four plates with the “interpreters,” which is the Book of Ether (28:11–17). The chapter closes Mosiah and prepares for Alma."
     },
     quote: { ref: "28:3",
@@ -559,11 +559,11 @@ window.CARDS.push(
       en: "they could not bear that any human soul should perish" },
     keyVerses: ["28:1", "28:2", "28:3", "28:5", "28:6", "28:10", "28:11", "28:17"],
     intro: {
-      zh: "「他們不忍心有任何一個人的靈魂滅亡。」（28:3）四個兒子的名字，艾蒙、亞倫、歐姆納、希姆尼，與先前提過的艾蒙（7 章）同名但不同人。他們的傳道經歷，在阿爾瑪書 17–26 章詳述。「無盡的痛苦」（endless torment）一語，在末世聖徒教會的教義中，與其他基督教傳統對永遠審判的看法有不同的說明。",
+      zh: "「他們不忍心有任何一個人的靈魂滅亡。」（28:3）四個兒子的名字，艾蒙、亞倫、奧姆納、海姆乃，與先前提過的艾蒙（7 章）同名但不同人。他們的傳道經歷，在阿爾瑪書 17–26 章詳述。「無盡的痛苦」（endless torment）一語，在末世聖徒教會的教義中，與其他基督教傳統對永遠審判的看法有不同的說明。",
       en: "“They could not bear that any human soul should perish” (28:3). The sons’ names (Ammon, Aaron, Omner, Himni); the Ammon here shares a name with the earlier one (ch. 7) but is a different man. Their mission is told in detail in Alma 17–26. “Endless torment” is explained differently in Latter-day Saint doctrine from other Christian traditions’ views of eternal judgment."
     },
     tip: {
-      zh: "四個兒子的名字是艾蒙、亞倫、歐姆納、希姆尼，艾蒙與 7 章的艾蒙同名但不同人；他們的傳道經歷在阿爾瑪書 17–26 章詳述。",
+      zh: "四個兒子的名字是艾蒙、亞倫、奧姆納、海姆乃，艾蒙與 7 章的艾蒙同名但不同人；他們的傳道經歷在阿爾瑪書 17–26 章詳述。",
       en: "The four sons are Ammon, Aaron, Omner and Himni, and this Ammon is a different man from the one in ch. 7; their mission is told in Alma 17–26."
     },
     related: ["alma_the_younger_and_the_angel", "mosiah_ends_the_kings", "a_seer_is_greater_than_a_prophet", "alma_the_elder"]

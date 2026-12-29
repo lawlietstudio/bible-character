@@ -2,7 +2,7 @@
 // Verse text comes from data/bom-helaman.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
 // (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// (希拉曼, 派賀藍, 基士庫門, 甘大安敦, 尼腓, 李海, 柯林德茂, 撒母耳 …).
+// (希拉曼, 派賀藍, 凱虛庫門, 甘大安敦, 尼腓, 李海, 柯林德茂, 撒母耳 …).
 // Flagged rather than decided: the book's linking of prosperity, pride and ruin; the secret combinations; and the signs
 // foretold by Samuel.
 
@@ -61,8 +61,8 @@ window.CARDS.push(
       { zh: "嚴重分歧", en: "A Serious Difficulty", ref: "1:1",
         dzh: "尼腓人中間開始有嚴重的爭執。",
         den: "there began to be a serious difficulty among the people of the Nephites." },
-      { zh: "基士庫門行刺", en: "Kishkumen Strikes", ref: "1:9",
-        dzh: "他們派基士庫門到審判席前，趁派賀藍坐著時刺殺了他。",
+      { zh: "凱虛庫門行刺", en: "Kishkumen Strikes", ref: "1:9",
+        dzh: "他們派凱虛庫門到審判席前，趁派賀藍坐著時刺殺了他。",
         den: "they sent forth one Kishkumen, even to the judgment-seat of Pahoran, and murdered Pahoran as he sat upon the judgment-seat." }
     ],
     traits: [
@@ -93,7 +93,7 @@ window.CARDS.push(
     id: "gadiantons_secret_band", book: "bom-helaman", no: 2, kind: "person", type: "scheme", rarity: 3,
     zh: "甘大安敦的秘密結社", en: "Gadianton’s Secret Band",
     tag: { zh: "能言善道的首領", en: "Expert in Many Words" },
-    role: { zh: "基士庫門黨羽的領袖（2 章）", en: "Leader of Kishkumen’s band (ch. 2)" },
+    role: { zh: "凱虛庫門黨羽的領袖（2 章）", en: "Leader of Kishkumen’s band (ch. 2)" },
     ch: [2, 6],
     passages: ["2:2-14", "6:18-30"],
     moves: [
@@ -137,10 +137,10 @@ window.CARDS.push(
     passages: ["2:6-9"],
     moves: [
       { zh: "套出真相", en: "Drawing Out the Truth", ref: "2:8",
-        dzh: "僕人得知基士庫門的心意，明白他要行兇。",
+        dzh: "僕人得知凱虛庫門的心意，明白他要行兇。",
         den: "when the servant of Helaman had known all the heart of Kishkumen" },
       { zh: "一擊制止", en: "Stopped", ref: "2:9",
-        dzh: "僕人在往審判席的路上刺死了基士庫門。",
+        dzh: "僕人在往審判席的路上刺死了凱虛庫門。",
         den: "the servant of Helaman, as they were going forth unto the judgment-seat, did stab Kishkumen even to the heart" }
     ],
     traits: [
@@ -148,7 +148,7 @@ window.CARDS.push(
       { k: "identity", zh: "名字沒有記下的忠僕", en: "An unnamed loyal servant" }
     ],
     lesson: {
-      zh: "基士庫門又想行刺希拉曼，一名僕人夜裡出外打聽，以同黨暗號套出計劃，阻止了他。忠心的小人物可以改變大事。注意：這是故事裡的自衛行動，不是叫人用暴力解決紛爭。",
+      zh: "凱虛庫門又想行刺希拉曼，一名僕人夜裡出外打聽，以同黨暗號套出計劃，阻止了他。忠心的小人物可以改變大事。注意：這是故事裡的自衛行動，不是叫人用暴力解決紛爭。",
       en: "Kishkumen plots to kill Helaman; a servant out at night learns of it by the band’s own sign and stops him. A faithful nobody can change great events. Note this is defence within the story, not a model for settling quarrels by force."
     },
     quote: { ref: "2:9",

@@ -2,7 +2,7 @@
 // Verse text comes from data/bom-wordsofmormon.text.js: English only, from Project Gutenberg eBook #17 (public domain in the US).
 // The official Chinese translation is © Intellectual Reserve, Inc., so it is NOT reproduced; every Chinese line on the cards
 // (and every `quote.zh`) is this site's own writing, not an official translation. Proper names follow the Church's Chinese usage
-// (摩爾門, 摩羅乃, 便雅憫, 亞瑪力依 …).
+// (摩爾門, 摩羅乃, 便雅憫, 亞瑪力 …).
 // Flagged rather than decided: "a wise purpose" (1:7) — Latter-day Saint tradition links it to the lost 116 manuscript pages
 // (Doctrine and Covenants 3 and 10), which the text itself does not mention; and the description of Benjamin's reign (1:12–18).
 
@@ -122,7 +122,7 @@ window.CARDS.push(
     passages: ["1:10-11"],
     moves: [
       { zh: "放在一起保存", en: "Put with the Other Plates", ref: "1:10",
-        dzh: "亞瑪力依把這些頁片交給便雅憫王之後，他把它們與其他頁片放在一起，那些頁片是代代相傳的。",
+        dzh: "亞瑪力把這些頁片交給便雅憫王之後，他把它們與其他頁片放在一起，那些頁片是代代相傳的。",
         den: "after Amaleki had delivered up these plates into the hands of king Benjamin, he took them and put them with the other plates" },
       { zh: "我向神禱告，願它們被保存", en: "I Pray to God That They May Be Preserved", ref: "1:11",
         dzh: "它們從便雅憫王一代代傳下，直到落到我手中；我摩爾門向神禱告，願它們從此被保存。",
@@ -133,7 +133,7 @@ window.CARDS.push(
       { k: "weakness", zh: "能否被保存，也要靠祈求，因為危險始終在（1:11）", en: "Whether it is preserved also depends on prayer, because danger is constant (1:11)" }
     ],
     lesson: {
-      zh: "這一小段交代了頁片的流傳：亞瑪力依把小片交給便雅憫王之後，便雅憫把它們與其他頁片放在一起，「這些頁片是從王傳到王，一代傳一代，直到落在我手裡」（1:10-11）。摩爾門的反應很簡單：「我摩爾門向神禱告，願它們從此以後被保存」（1:11）。他接著說，他知道它們會被保存，因為「在這些頁片上，有給我的人民許多偉大的預言」（1:11）。一份紀錄，靠一代一代人的手傳下來；而最後一位交託的人，用禱告把它託付給神。",
+      zh: "這一小段交代了頁片的流傳：亞瑪力把小片交給便雅憫王之後，便雅憫把它們與其他頁片放在一起，「這些頁片是從王傳到王，一代傳一代，直到落在我手裡」（1:10-11）。摩爾門的反應很簡單：「我摩爾門向神禱告，願它們從此以後被保存」（1:11）。他接著說，他知道它們會被保存，因為「在這些頁片上，有給我的人民許多偉大的預言」（1:11）。一份紀錄，靠一代一代人的手傳下來；而最後一位交託的人，用禱告把它託付給神。",
       en: "This short passage accounts for the plates’ transmission: after Amaleki delivers the small plates to king Benjamin, Benjamin “put them with the other plates … which were handed down by the kings, from generation to generation until they have fallen into my hands” (1:10–11). Mormon’s response is simple: “And I, Mormon, pray to God that they may be preserved from this time henceforth” (1:11). He adds that he knows they will be preserved, because these plates carry great prophecies. A record survives through generations of hands; and the last to be entrusted places it in God’s hands by prayer."
     },
     quote: { ref: "1:11",
